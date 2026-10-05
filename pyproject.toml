@@ -1,0 +1,58 @@
+[project]
+name = "isinglib-benchmarks"
+version = "0.1.0"
+description = "Literature benchmark instances for isinglib, shipped as isinglib-native npz"
+authors = [
+    { name = "ToonBettens", email = "toon.bettens@outlook.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "isinglib",
+]
+
+[tool.uv.sources]
+isinglib = { path = "../lib", editable = true }
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.16.1",
+    "ty>=0.0.65",
+]
+
+[tool.ruff]
+target-version = "py313"
+src = ["src"]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "UP", "B", "C4", "SIM", "RUF", "NPY", "PTH", "PT", "TID", "ERA"]
+ignore = [
+    "E501",   # line-too-long - prefer to manage by hand
+    "PT018",  # forced splitting of assertions
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["isinglib_benchmarks"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["PT011"]  # forced match parameter in pytest.raises
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.ty.environment]
+python-version = "3.13"
+python-platform = "all"
+root = ["src"]
+
+[tool.ty.src]
+include = ["src", "tests", "scripts"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers --strict-config"

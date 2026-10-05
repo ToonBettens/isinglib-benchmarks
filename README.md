@@ -1,0 +1,31 @@
+# isinglib-benchmarks
+
+Literature benchmark instances for [isinglib](../lib), shipped with the package as
+isinglib-native npz files. Nothing is downloaded at runtime.
+
+```python
+import isinglib_benchmarks as bm
+
+bm.list_families()  # ["biqmac", ...]
+bm.list_instances("biqmac")  # ["rudy/pm1s_80.0", ...]
+problem = bm.load("biqmac", "rudy/pm1s_80.0")  # an isinglib Problem
+bm.info("biqmac", "rudy/pm1s_80.0")  # citation, source, best-known value, checksum
+```
+
+Instances are addressed by family and a path within it, mirroring the data tree
+`src/isinglib_benchmarks/data/<family>/<instance>.npz`. The files decide what exists:
+drop your own npz into the tree and `load` and `list_instances` see it. `index.json`
+only adds metadata, which `info` reads. Pass `root=` to any function to read a detached
+tree instead of the shipped one.
+
+## Development
+
+```bash
+uv sync
+uv run ruff format
+uv run ruff check
+uv run ty check
+uv run pytest
+```
+
+Translation scripts that turn upstream files into the npz tree live in `scripts/`.
