@@ -14,6 +14,7 @@ gives byte-identical files. Never edit the output by hand, change an input and r
 
 ```bash
 uv run python translate/biqmac.py           # --fetch downloads missing upstream files
+uv run python translate/gset.py             # about a minute: the largest graphs have 10000 nodes
 uv run pytest                               # checks the output against itself
 ```
 

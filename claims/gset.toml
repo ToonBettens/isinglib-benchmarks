@@ -1,0 +1,319 @@
+# Best known Gset cuts from the literature, as energy = -cut. Collected 2026-10-12.
+# Each value cites the earliest of the papers we hold that reports it: G1-G54 from MOH
+# (ma2017, Table 1), G55-G72 from Shylo et al. (shylo2015), LPI (goudet2024, Tables 2-3)
+# and later papers. optimal = true marks values glass2026 matches with an upper bound.
+# G77 and G81 are not translated yet (n > 10000); their best cuts are 9940 and 14060
+# (zick2026, optimal by glass2026).
+
+[["G1"]]
+energy = -11624.0
+reference = "ma2017"
+
+[["G2"]]
+energy = -11620.0
+reference = "ma2017"
+
+[["G3"]]
+energy = -11622.0
+reference = "ma2017"
+
+[["G4"]]
+energy = -11646.0
+reference = "ma2017"
+
+[["G5"]]
+energy = -11631.0
+reference = "ma2017"
+
+[["G6"]]
+energy = -2178.0
+reference = "ma2017"
+
+[["G7"]]
+energy = -2006.0
+reference = "ma2017"
+
+[["G8"]]
+energy = -2005.0
+reference = "ma2017"
+
+[["G9"]]
+energy = -2054.0
+reference = "ma2017"
+
+[["G10"]]
+energy = -2000.0
+reference = "ma2017"
+
+[["G11"]]
+energy = -564.0
+reference = "ma2017"
+
+[["G11"]]
+energy = -564.0
+reference = "glass2026"
+optimal = true
+
+[["G12"]]
+energy = -556.0
+reference = "ma2017"
+
+[["G13"]]
+energy = -582.0
+reference = "ma2017"
+
+[["G14"]]
+energy = -3064.0
+reference = "ma2017"
+
+[["G15"]]
+energy = -3050.0
+reference = "ma2017"
+
+[["G16"]]
+energy = -3052.0
+reference = "ma2017"
+
+[["G17"]]
+energy = -3047.0
+reference = "ma2017"
+
+[["G18"]]
+energy = -992.0
+reference = "ma2017"
+
+[["G19"]]
+energy = -906.0
+reference = "ma2017"
+
+[["G20"]]
+energy = -941.0
+reference = "ma2017"
+
+[["G21"]]
+energy = -931.0
+reference = "ma2017"
+
+[["G22"]]
+energy = -13359.0
+reference = "ma2017"
+
+[["G23"]]
+energy = -13344.0
+reference = "ma2017"
+
+[["G24"]]
+energy = -13337.0
+reference = "ma2017"
+
+[["G25"]]
+energy = -13340.0
+reference = "ma2017"
+
+[["G26"]]
+energy = -13328.0
+reference = "ma2017"
+
+[["G27"]]
+energy = -3341.0
+reference = "ma2017"
+
+[["G28"]]
+energy = -3298.0
+reference = "ma2017"
+
+[["G29"]]
+energy = -3405.0
+reference = "ma2017"
+
+[["G30"]]
+energy = -3413.0
+reference = "ma2017"
+
+[["G31"]]
+energy = -3310.0
+reference = "ma2017"
+
+[["G32"]]
+energy = -1410.0
+reference = "ma2017"
+
+[["G33"]]
+energy = -1382.0
+reference = "ma2017"
+
+[["G34"]]
+energy = -1384.0
+reference = "ma2017"
+
+[["G35"]]
+energy = -7687.0
+reference = "ma2017"
+
+[["G36"]]
+energy = -7680.0
+reference = "ma2017"
+
+[["G37"]]
+energy = -7691.0
+reference = "ma2017"
+
+[["G38"]]
+energy = -7688.0
+reference = "ma2017"
+
+[["G39"]]
+energy = -2408.0
+reference = "ma2017"
+
+[["G40"]]
+energy = -2400.0
+reference = "ma2017"
+
+[["G41"]]
+energy = -2405.0
+reference = "ma2017"
+
+[["G42"]]
+energy = -2481.0
+reference = "ma2017"
+
+[["G43"]]
+energy = -6660.0
+reference = "ma2017"
+
+[["G44"]]
+energy = -6650.0
+reference = "ma2017"
+
+[["G45"]]
+energy = -6654.0
+reference = "ma2017"
+
+[["G46"]]
+energy = -6649.0
+reference = "ma2017"
+
+[["G47"]]
+energy = -6657.0
+reference = "ma2017"
+
+[["G48"]]
+energy = -6000.0
+reference = "ma2017"
+
+[["G48"]]
+energy = -6000.0
+reference = "glass2026"
+optimal = true
+
+[["G49"]]
+energy = -6000.0
+reference = "ma2017"
+
+[["G49"]]
+energy = -6000.0
+reference = "glass2026"
+optimal = true
+
+[["G50"]]
+energy = -5880.0
+reference = "ma2017"
+
+[["G51"]]
+energy = -3848.0
+reference = "ma2017"
+
+[["G52"]]
+energy = -3851.0
+reference = "ma2017"
+
+[["G53"]]
+energy = -3850.0
+reference = "ma2017"
+
+[["G54"]]
+energy = -3852.0
+reference = "ma2017"
+
+[["G55"]]
+energy = -10299.0
+reference = "shylo2015"
+
+[["G56"]]
+energy = -4017.0
+reference = "shylo2015"
+
+[["G57"]]
+energy = -3494.0
+reference = "shylo2015"
+
+[["G57"]]
+energy = -3494.0
+reference = "glass2026"
+optimal = true
+
+[["G58"]]
+energy = -19294.0
+reference = "goudet2024"
+
+[["G59"]]
+energy = -6088.0
+reference = "goudet2024"
+
+[["G60"]]
+energy = -14190.0
+reference = "ma2017"
+
+[["G61"]]
+energy = -5799.0
+reference = "goudet2024"
+
+[["G62"]]
+energy = -4872.0
+reference = "goudet2024"
+
+[["G62"]]
+energy = -4872.0
+reference = "glass2026"
+optimal = true
+
+[["G63"]]
+energy = -27047.0
+reference = "khan2025"
+spins = "dc7d48547c2371a88a6d797ca52c047414e1e428043a3423d16bfc4b625c86bc87f6fd3fdc10ef3586c6e32cf35340632774a7856ed93a59eeaa8fbcfbe58886d08578a813187d95f47e1827a27b66f24085c14cb0e1d40f49689f4cdce41d4cc01315cebd1e9404ee3b1510a3907bd31d26c65595d8f24151feec32549385377eba7d8745ee11237f9aff0562e406de98d2c36340072e119c29131d5cc004b32be47994d5e08f4c76c11e77988472d278d442f8599e297e00e5ac8166c1dbc965d89909621ed83eec0a8802423ef71867e06fa1de1611fcf38d276cefedd2c87ffce4f12ef3092c3e3f3fe803ce0dae6b1d2b6bc470c08e6d481162c3389cbc4b7c58389a219db96ab9769a2dc4a52e832e9dbc7fa83e58166f3c1b3fb2c4b45896062f55b63b689efd19258a9d18c3e305e1e935c4d2206898d3b38d13dbc33b38c7a5f92e6c20c956a21e84c2351227139c1b50845b53aecabc7c22e1c65337e534fd942af24620f3765f79a4b11da0fe230caff68a060ff1de601529013b8120fc2222a6b4c17545616a4b89bbc8d8f83dc7624395737091f77f58f0de395c09afdbfa66e8824c091fad3eb216acc521a24d2dca6232084a014bb1a1286afb6a76e9a1e84fd1f975f8a723091f3242746f24b99ce66ec32ed329352652ff464c13b1da14612072afe0a36f39d6ca5d5a0586d35517a99369c90544c43016d131074526c59d82874a51bf73d58d1857ce1ec4ffa2f26ca9e0ec557252f862452b8422a79fe4bdcbda006bb720f5308033ba559f181e16244224e2bb83d7b557d0c5b05299cc179134c46e6cf2c494fa5459cb8e631516d9ba81f79ab743426ba0852fb662a0c90c1b0c6527159042b60bb21e1a8353e121ce2c64b30352b1fd0540625013315ab24ceb1d10cdb48f3010c4997bb3ad6445b4e58e8dd7fe84fe35d29611c924a590743ce83584b787a58f415802c919dbbb53a6c9c878f4a77180adec821450c65cca2d3614db9afe641f1959f4fe645889dd59d75e8f6e8e309534a1d10f29498a597d6599468bfcc88e436d72206cc76ded8f1f2f1b2408f49f9536e4be441045d97dd60f4c4225b7ef88e2e0d1dc76a99f52510c059f6d926685d65f14480cbd9a7e89d771ee0aba13cb779e4ea19d7f5068dc53a62f73593217ab83a393e7b1b58d2f9c2594308adbfb69e6cccc86f68e6f7e19210089854636cdb8519d17def0fb"
+
+[["G64"]]
+energy = -8753.0
+reference = "zick2026"
+spins = "1aa3afee1e48838092d9d58744bafd15bb3361383977dfaacd44aac9e6bc0312e6a6b04c83dcb6c77031083fa888add9f1cb1cd587312c3aeb32a7b77928cc035647a6dc719986a7dd2f247b33b7f2e4815fe4a774517fcbb26e98e9ba2717c169bb35f3f942423c605d4dcf52bb23fcfdc180e45afa6e892e688046b93919ee409fee0553c740112136c250d9ca6a1fde140d9d22f00f57792a2cb478faf42a960ccc2d1a4a02f7cc2b4e2414bfb8b013b95ae588d8244677079c487ba9b37f64e071a3c0b9c821d1ae79a8477d0aee81239245d095b1706da6e178ea395357587a1639fbdd50aa4721c229145d49c23a361cf4442a57dac31a12630d1cad0e2147ad7e92b55ff1835e20004765cb388d837acd519eabd085b5c05122926a676a5d3114aac80e983631eb6d4400bc6206489dfbb8be1d6c45a476496a129753520feedd68c8dd24997f0121bb3923d94ff12071b3aba9b74453032730da20499208a6a681686b7e7cd4756afc6301dabe588611e561a4d9b4fe052fc43e07a4a957ff793db88a2213db759816da3c00cd1dac324b118afc3dac2656b05b41d8d7a42abb5b3c91ad7024d991ee2c4595efc4b1972e70fd0f97a19c9c4e9e1ca4d60c3504ece75aeb49b10c38f80e6f51ad14c38d3614b2d9d2a94945ad6d635000584e651f69eecf9aca10ffadbf83879316677a081e2e548e7d3cfb440e9333a0325102c1a3c474627238e7425b2fcc5622c7fe8e9303d9b91f209308defe7311c3f04ce0e3378bd348ae842e77f3acdefc1126d89ccf3d3733433441f0973f0681bf89f0f8d939844fbd73105fec876bd55123fcf6e989f455f2a82e86c840560ad3e8dca12614b777ef7731822bae3c39b7b4ff5f916e7a28b5efa871570063474db3b45ecf82f917a5e5feaf5e8dc3bc28472e9c2981df7828625eaa59814cd1bc8b95abee7de10860ddca20f50cf214d59ed9cf6889fb0dcf12307fd12aefb0f3c9816962351b2832cda38bafe5a8034981e6a6ed4a60a97c142cda59267af1ec0f9b01c91e7369f99f7f933eafbad3abe392512aa99fd8fdab42e1db3783ee7f5e9110095a6ba2162f01217660bb5d6ab87b78490b4d9144e1dbe65c4c062aa1ca2e55a8c5025e30abeaf9c4ce366c47ea7c1435e3bc5dfd5110c5e9f723da5e607b99ee74b53d3788dc732a28fd5093187cb2bed3432de2997bd48f2bd604bebbc3654f0ad49a43"
+
+[["G65"]]
+energy = -5562.0
+reference = "shylo2015"
+
+[["G65"]]
+energy = -5562.0
+reference = "glass2026"
+optimal = true
+
+[["G66"]]
+energy = -6364.0
+reference = "shylo2015"
+
+[["G67"]]
+energy = -6950.0
+reference = "shylo2015"
+
+[["G70"]]
+energy = -9595.0
+reference = "goudet2024"
+
+[["G72"]]
+energy = -7008.0
+reference = "zick2026"
+
+[["G72"]]
+energy = -7008.0
+reference = "glass2026"
+optimal = true

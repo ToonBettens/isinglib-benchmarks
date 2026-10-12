@@ -4410,5 +4410,837 @@
       },
       "sha256": "40274553b407bd1800c849d02d7d4cf5c56c5af61b53e4dd11bc1d0e86c1124a"
     }
+  },
+  "gset": {
+    "G1": {
+      "best": {
+        "energy": -11624.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G1"
+      },
+      "sha256": "cf51ecb24d44acf90cbc9fb6ee9367c3734bfb37a93d54b85be9ce583f57b543"
+    },
+    "G10": {
+      "best": {
+        "energy": -2000.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G10"
+      },
+      "sha256": "4b1f55062b82b804b0df5d55e5f5e75e6312a77a825e52e2365483b5a0a5f260"
+    },
+    "G11": {
+      "best": {
+        "energy": -564.0,
+        "optimal": true,
+        "reference": "M. Glass, M. Feder, Maximum cut algorithms and upper bounds for planar and toroidal graphs, arXiv:2606.28478, 2026."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G11"
+      },
+      "sha256": "57091a75e4210134f7cc3516affeb17107a4bf2ad570602e53095f628e66fc10"
+    },
+    "G12": {
+      "best": {
+        "energy": -556.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G12"
+      },
+      "sha256": "edf8d62be9ec0423774f5a8600482fa526db6fa8982e04b22cf59a6f5e78cc45"
+    },
+    "G13": {
+      "best": {
+        "energy": -582.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G13"
+      },
+      "sha256": "719192a90a749e8c695681c919a0fe7262c5b690f22fffdae339bf422c19d252"
+    },
+    "G14": {
+      "best": {
+        "energy": -3064.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G14"
+      },
+      "sha256": "ed647327d1f5e1eedc806f4133b11b955c6414eeea2dabfb4d10f0a60642ed9e"
+    },
+    "G15": {
+      "best": {
+        "energy": -3050.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G15"
+      },
+      "sha256": "c05fd79da06fef113ae066125d3d512404b50df27e38d0ca7733be85baf7d3cb"
+    },
+    "G16": {
+      "best": {
+        "energy": -3052.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G16"
+      },
+      "sha256": "8a1b675f537562c65278a107fb0cdc8368922bb5dac5e5c845c84d1e678eb71a"
+    },
+    "G17": {
+      "best": {
+        "energy": -3047.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G17"
+      },
+      "sha256": "78ea8c2a6c7b30542720a356ee82f38c2f06fc5bbb821a5e4dd09aa5d28a2632"
+    },
+    "G18": {
+      "best": {
+        "energy": -992.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G18"
+      },
+      "sha256": "17629818f003345f39a31a9b0805b0b9e5b6ee98167a845c9a5e842e60c9b4fa"
+    },
+    "G19": {
+      "best": {
+        "energy": -906.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G19"
+      },
+      "sha256": "59c4a13924f5d8f23ea1b314241910abd87271f3cf56abbcc66a413fc7eb2f3a"
+    },
+    "G2": {
+      "best": {
+        "energy": -11620.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G2"
+      },
+      "sha256": "fb53eba977306aed366dd770e7e67b59c9653c74b0969f42e6445dec2369c129"
+    },
+    "G20": {
+      "best": {
+        "energy": -941.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G20"
+      },
+      "sha256": "820eb63571672f4980d0dc2880408863c87952098516910d3f1ebb8d57a8f987"
+    },
+    "G21": {
+      "best": {
+        "energy": -931.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G21"
+      },
+      "sha256": "e5df6783f638eab6637f9a0770ca86530a3001391a3b019e9ba9bef3442cc13d"
+    },
+    "G22": {
+      "best": {
+        "energy": -13359.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G22"
+      },
+      "sha256": "9336d48bd6c8a264a88013c7954557c68a04471f11a64a5e0a34c6f6f17e2435"
+    },
+    "G23": {
+      "best": {
+        "energy": -13344.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G23"
+      },
+      "sha256": "eac88a12cc3215e4f7aefed2697231637cd2c049b210257edf92aaa727cf1918"
+    },
+    "G24": {
+      "best": {
+        "energy": -13337.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G24"
+      },
+      "sha256": "b67f3a084ba9cb1f86810f11f02a4824f061a405b6fc3e7d35a44f620b0511e5"
+    },
+    "G25": {
+      "best": {
+        "energy": -13340.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G25"
+      },
+      "sha256": "7c9a552a1a718e0d08e85e296fd7f296c9e1a7ed8e82257d55787a13992c2d66"
+    },
+    "G26": {
+      "best": {
+        "energy": -13328.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G26"
+      },
+      "sha256": "532d66dc3c4c0c409faa5f3820554199bd15e60476960a2a4b05e9a562dbe239"
+    },
+    "G27": {
+      "best": {
+        "energy": -3341.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G27"
+      },
+      "sha256": "c9fb1f62740b968d77db9aea70e9ff520647c91d0c7799a4ecdaadc94f52bdfa"
+    },
+    "G28": {
+      "best": {
+        "energy": -3298.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G28"
+      },
+      "sha256": "b32e1d19d4d06a2d0bfea07197e5ebbdf58f6b605cfd929ae118f2576ef9fdd5"
+    },
+    "G29": {
+      "best": {
+        "energy": -3405.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G29"
+      },
+      "sha256": "5afad59d64529f3d3819a0031d8f409a59dde3d8447cf51cce94d33cde2412fc"
+    },
+    "G3": {
+      "best": {
+        "energy": -11622.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G3"
+      },
+      "sha256": "0c8498ea98f19fbcb0f51d2561659810211ee3698dfa13a9d7dde0308c6ac4a8"
+    },
+    "G30": {
+      "best": {
+        "energy": -3413.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G30"
+      },
+      "sha256": "6c4558f5e16c014d11085447ffee8b3a315495f0aebb3ec39d5cd5729cc28d1b"
+    },
+    "G31": {
+      "best": {
+        "energy": -3310.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G31"
+      },
+      "sha256": "daba33e81953146ee94fa21c9d71d5026d5ed5e645d3337b940a67149aa7ad8d"
+    },
+    "G32": {
+      "best": {
+        "energy": -1410.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G32"
+      },
+      "sha256": "749f50eaea59703426d48e73316d42cf69ffd857ac716f37c9c9a09dcb5a532d"
+    },
+    "G33": {
+      "best": {
+        "energy": -1382.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G33"
+      },
+      "sha256": "5f412f78c5dcd480652d4eb8d5e9512e101e7f75c6d88e6f711b2bb21989de2d"
+    },
+    "G34": {
+      "best": {
+        "energy": -1384.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G34"
+      },
+      "sha256": "f693cc10be8305deb1974a340d8af66e54bf43f8ac0abb841c3dfaadaafe508e"
+    },
+    "G35": {
+      "best": {
+        "energy": -7687.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G35"
+      },
+      "sha256": "64d1356fdfc2bf25c0c2fdf88c36b8a40f0a5aa9275121f3a6699f4c82c13959"
+    },
+    "G36": {
+      "best": {
+        "energy": -7680.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G36"
+      },
+      "sha256": "9ef269c6dedd96b792135893d41d5aa8e202bb9891824333b828433149901b62"
+    },
+    "G37": {
+      "best": {
+        "energy": -7691.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G37"
+      },
+      "sha256": "b204f6148b2187b2d41ad798a15fd92c7d7c5f409d830f9d0763a86d45056bb8"
+    },
+    "G38": {
+      "best": {
+        "energy": -7688.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G38"
+      },
+      "sha256": "a11963cd5d993e4f38408712454e7b41b389e35b80953ed8afb408b7c7011754"
+    },
+    "G39": {
+      "best": {
+        "energy": -2408.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G39"
+      },
+      "sha256": "30b2bc4ae07030057472110d6b12a17d7680018f70c2a3c878ccbfd40d48d5be"
+    },
+    "G4": {
+      "best": {
+        "energy": -11646.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G4"
+      },
+      "sha256": "1616cfb2f6168435cdbdb1b9d2f88fe15adb1e840d904993a9277acdd7e13cb0"
+    },
+    "G40": {
+      "best": {
+        "energy": -2400.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G40"
+      },
+      "sha256": "a8cfb05b994819557d5496899f43d2a239a4198cc194328278b1e79c5c25289a"
+    },
+    "G41": {
+      "best": {
+        "energy": -2405.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G41"
+      },
+      "sha256": "6c1321b31726f4d96e4b3d1eaf1ab4119407066261e38d3744755820928a6667"
+    },
+    "G42": {
+      "best": {
+        "energy": -2481.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G42"
+      },
+      "sha256": "e889b33135faadc32116aabd4aa7550f59767d6ca1a8ac7baa45e2e568fa6815"
+    },
+    "G43": {
+      "best": {
+        "energy": -6660.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G43"
+      },
+      "sha256": "1d87d157f30449023ba8255353f2968e42859e482f9b5b57a43c0ac5d0496b92"
+    },
+    "G44": {
+      "best": {
+        "energy": -6650.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G44"
+      },
+      "sha256": "ee5537bc6d487f31dcf38766088e336781aad5594478b9eeb150d338858161b5"
+    },
+    "G45": {
+      "best": {
+        "energy": -6654.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G45"
+      },
+      "sha256": "28f3615a4938e9fca54dcab2f12376ef8ddf491b329087ac5a546fa62b4517a2"
+    },
+    "G46": {
+      "best": {
+        "energy": -6649.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G46"
+      },
+      "sha256": "1e5aa04f8170eceaadefccfc4a542a4cda0cc5c67abdb6bef18b67028a8fa549"
+    },
+    "G47": {
+      "best": {
+        "energy": -6657.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G47"
+      },
+      "sha256": "c4eac6e1b17e08ff8f009ec4b1e3a19b40b0cda8d9e1caaee49507d7a52174ec"
+    },
+    "G48": {
+      "best": {
+        "energy": -6000.0,
+        "optimal": true,
+        "reference": "M. Glass, M. Feder, Maximum cut algorithms and upper bounds for planar and toroidal graphs, arXiv:2606.28478, 2026."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G48"
+      },
+      "sha256": "f79236ba0310977a32721cf54107c01910b46220af3fdcdf5d83a70198f124ad"
+    },
+    "G49": {
+      "best": {
+        "energy": -6000.0,
+        "optimal": true,
+        "reference": "M. Glass, M. Feder, Maximum cut algorithms and upper bounds for planar and toroidal graphs, arXiv:2606.28478, 2026."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G49"
+      },
+      "sha256": "21ac71c3c012054cb200bc813e6dbdd862634cf9a9c14a9218006ef95aacbb07"
+    },
+    "G5": {
+      "best": {
+        "energy": -11631.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G5"
+      },
+      "sha256": "afa8f1d2513d6a8aaea46b707c45cd4bc9289d724e7adcb39ad676cc4bb5e84a"
+    },
+    "G50": {
+      "best": {
+        "energy": -5880.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G50"
+      },
+      "sha256": "c40a6adbf05d030af05acafdd9d8fd9739a70b44589b88bfb17c704534f01a60"
+    },
+    "G51": {
+      "best": {
+        "energy": -3848.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G51"
+      },
+      "sha256": "eb485a855dc4352bbbdbe230f5cc66a0406638b079234650f190c1b507f76b35"
+    },
+    "G52": {
+      "best": {
+        "energy": -3851.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G52"
+      },
+      "sha256": "d780d42944e026d1832fdcc77edd45869b20d1410b795de297e24fb907dd632c"
+    },
+    "G53": {
+      "best": {
+        "energy": -3850.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G53"
+      },
+      "sha256": "f43ba3eb6ccfe948ab10090e7d8f77f403d2f687ea922e44f37c1f691bcfe9d8"
+    },
+    "G54": {
+      "best": {
+        "energy": -3852.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G54"
+      },
+      "sha256": "07d5f22f5c6583973f7dda3aad0ad52d2273d1a12c34b8322d9df1afd6c5f0e3"
+    },
+    "G55": {
+      "best": {
+        "energy": -10299.0,
+        "optimal": false,
+        "reference": "V. P. Shylo, F. Glover, I. V. Sergienko, Teams of global equilibrium search algorithms for solving the weighted maximum cut problem in parallel, Cybernetics and Systems Analysis 51(1):16-24, 2015."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G55"
+      },
+      "sha256": "1d27c2b245a651c1657e2bf44d21cb27b13f1f32cd495ac793dd56ab21dd510d"
+    },
+    "G56": {
+      "best": {
+        "energy": -4017.0,
+        "optimal": false,
+        "reference": "V. P. Shylo, F. Glover, I. V. Sergienko, Teams of global equilibrium search algorithms for solving the weighted maximum cut problem in parallel, Cybernetics and Systems Analysis 51(1):16-24, 2015."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G56"
+      },
+      "sha256": "baec915d9f7c4fb48456fec0e2efefa0726f934200644a2a936944abdef3f07a"
+    },
+    "G57": {
+      "best": {
+        "energy": -3494.0,
+        "optimal": true,
+        "reference": "M. Glass, M. Feder, Maximum cut algorithms and upper bounds for planar and toroidal graphs, arXiv:2606.28478, 2026."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G57"
+      },
+      "sha256": "142bd2df983869c279cba1b21f55cefe2394b37d1163d401737f6fe7a599a6df"
+    },
+    "G58": {
+      "best": {
+        "energy": -19294.0,
+        "optimal": false,
+        "reference": "O. Goudet, A. Goëffon, J.-K. Hao, A large population island framework for the unconstrained binary quadratic problem, Computers & Operations Research 168:106684, 2024."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G58"
+      },
+      "sha256": "94a67f93177b8160b3cdfa157a42553c12bca87896bc724a7ae4b66c039480db"
+    },
+    "G59": {
+      "best": {
+        "energy": -6088.0,
+        "optimal": false,
+        "reference": "O. Goudet, A. Goëffon, J.-K. Hao, A large population island framework for the unconstrained binary quadratic problem, Computers & Operations Research 168:106684, 2024."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G59"
+      },
+      "sha256": "1421c662f685d28452debdcd80ed45bbbde7caced17e0c30caa2d7086972011a"
+    },
+    "G6": {
+      "best": {
+        "energy": -2178.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G6"
+      },
+      "sha256": "9c2ae9a570b2893ada1d28aa0996e8fcae91acbd99105faf0f38c04fff8ad656"
+    },
+    "G60": {
+      "best": {
+        "energy": -14190.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G60"
+      },
+      "sha256": "6ecb343cef0d6b4878d2522f0c339f14e94fb07a58dd224b3fc4d1b7afd9ec87"
+    },
+    "G61": {
+      "best": {
+        "energy": -5799.0,
+        "optimal": false,
+        "reference": "O. Goudet, A. Goëffon, J.-K. Hao, A large population island framework for the unconstrained binary quadratic problem, Computers & Operations Research 168:106684, 2024."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G61"
+      },
+      "sha256": "6b4a48f22436e6163dffbd797ae82c4a23b8b88d31ebbdfbd00fcc21cac29c45"
+    },
+    "G62": {
+      "best": {
+        "energy": -4872.0,
+        "optimal": true,
+        "reference": "M. Glass, M. Feder, Maximum cut algorithms and upper bounds for planar and toroidal graphs, arXiv:2606.28478, 2026."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G62"
+      },
+      "sha256": "9a39c886d108466d41f124292396be20712242aae5dccf4a50d3e7c1c8310475"
+    },
+    "G63": {
+      "best": {
+        "energy": -27047.0,
+        "optimal": false,
+        "reference": "N. Khan et al., New best-known max-cut solution for the G63 instance in the G-set benchmark, arXiv:2510.21105, 2025.",
+        "spins": "dc7d48547c2371a88a6d797ca52c047414e1e428043a3423d16bfc4b625c86bc87f6fd3fdc10ef3586c6e32cf35340632774a7856ed93a59eeaa8fbcfbe58886d08578a813187d95f47e1827a27b66f24085c14cb0e1d40f49689f4cdce41d4cc01315cebd1e9404ee3b1510a3907bd31d26c65595d8f24151feec32549385377eba7d8745ee11237f9aff0562e406de98d2c36340072e119c29131d5cc004b32be47994d5e08f4c76c11e77988472d278d442f8599e297e00e5ac8166c1dbc965d89909621ed83eec0a8802423ef71867e06fa1de1611fcf38d276cefedd2c87ffce4f12ef3092c3e3f3fe803ce0dae6b1d2b6bc470c08e6d481162c3389cbc4b7c58389a219db96ab9769a2dc4a52e832e9dbc7fa83e58166f3c1b3fb2c4b45896062f55b63b689efd19258a9d18c3e305e1e935c4d2206898d3b38d13dbc33b38c7a5f92e6c20c956a21e84c2351227139c1b50845b53aecabc7c22e1c65337e534fd942af24620f3765f79a4b11da0fe230caff68a060ff1de601529013b8120fc2222a6b4c17545616a4b89bbc8d8f83dc7624395737091f77f58f0de395c09afdbfa66e8824c091fad3eb216acc521a24d2dca6232084a014bb1a1286afb6a76e9a1e84fd1f975f8a723091f3242746f24b99ce66ec32ed329352652ff464c13b1da14612072afe0a36f39d6ca5d5a0586d35517a99369c90544c43016d131074526c59d82874a51bf73d58d1857ce1ec4ffa2f26ca9e0ec557252f862452b8422a79fe4bdcbda006bb720f5308033ba559f181e16244224e2bb83d7b557d0c5b05299cc179134c46e6cf2c494fa5459cb8e631516d9ba81f79ab743426ba0852fb662a0c90c1b0c6527159042b60bb21e1a8353e121ce2c64b30352b1fd0540625013315ab24ceb1d10cdb48f3010c4997bb3ad6445b4e58e8dd7fe84fe35d29611c924a590743ce83584b787a58f415802c919dbbb53a6c9c878f4a77180adec821450c65cca2d3614db9afe641f1959f4fe645889dd59d75e8f6e8e309534a1d10f29498a597d6599468bfcc88e436d72206cc76ded8f1f2f1b2408f49f9536e4be441045d97dd60f4c4225b7ef88e2e0d1dc76a99f52510c059f6d926685d65f14480cbd9a7e89d771ee0aba13cb779e4ea19d7f5068dc53a62f73593217ab83a393e7b1b58d2f9c2594308adbfb69e6cccc86f68e6f7e19210089854636cdb8519d17def0fb"
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G63"
+      },
+      "sha256": "0f0a592f36c25d4ee55f7cc5bb319292dadd3107ebbd7e19bf66ff94ad9d69cb"
+    },
+    "G64": {
+      "best": {
+        "energy": -8753.0,
+        "optimal": false,
+        "reference": "K. M. Zick et al., Cosm: Collective switched motion for sparse Ising optimization, arXiv:2605.30355, 2026.",
+        "spins": "1aa3afee1e48838092d9d58744bafd15bb3361383977dfaacd44aac9e6bc0312e6a6b04c83dcb6c77031083fa888add9f1cb1cd587312c3aeb32a7b77928cc035647a6dc719986a7dd2f247b33b7f2e4815fe4a774517fcbb26e98e9ba2717c169bb35f3f942423c605d4dcf52bb23fcfdc180e45afa6e892e688046b93919ee409fee0553c740112136c250d9ca6a1fde140d9d22f00f57792a2cb478faf42a960ccc2d1a4a02f7cc2b4e2414bfb8b013b95ae588d8244677079c487ba9b37f64e071a3c0b9c821d1ae79a8477d0aee81239245d095b1706da6e178ea395357587a1639fbdd50aa4721c229145d49c23a361cf4442a57dac31a12630d1cad0e2147ad7e92b55ff1835e20004765cb388d837acd519eabd085b5c05122926a676a5d3114aac80e983631eb6d4400bc6206489dfbb8be1d6c45a476496a129753520feedd68c8dd24997f0121bb3923d94ff12071b3aba9b74453032730da20499208a6a681686b7e7cd4756afc6301dabe588611e561a4d9b4fe052fc43e07a4a957ff793db88a2213db759816da3c00cd1dac324b118afc3dac2656b05b41d8d7a42abb5b3c91ad7024d991ee2c4595efc4b1972e70fd0f97a19c9c4e9e1ca4d60c3504ece75aeb49b10c38f80e6f51ad14c38d3614b2d9d2a94945ad6d635000584e651f69eecf9aca10ffadbf83879316677a081e2e548e7d3cfb440e9333a0325102c1a3c474627238e7425b2fcc5622c7fe8e9303d9b91f209308defe7311c3f04ce0e3378bd348ae842e77f3acdefc1126d89ccf3d3733433441f0973f0681bf89f0f8d939844fbd73105fec876bd55123fcf6e989f455f2a82e86c840560ad3e8dca12614b777ef7731822bae3c39b7b4ff5f916e7a28b5efa871570063474db3b45ecf82f917a5e5feaf5e8dc3bc28472e9c2981df7828625eaa59814cd1bc8b95abee7de10860ddca20f50cf214d59ed9cf6889fb0dcf12307fd12aefb0f3c9816962351b2832cda38bafe5a8034981e6a6ed4a60a97c142cda59267af1ec0f9b01c91e7369f99f7f933eafbad3abe392512aa99fd8fdab42e1db3783ee7f5e9110095a6ba2162f01217660bb5d6ab87b78490b4d9144e1dbe65c4c062aa1ca2e55a8c5025e30abeaf9c4ce366c47ea7c1435e3bc5dfd5110c5e9f723da5e607b99ee74b53d3788dc732a28fd5093187cb2bed3432de2997bd48f2bd604bebbc3654f0ad49a43"
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G64"
+      },
+      "sha256": "8b2d949f31eb7b84a69aca5f47a05dd475a298be02f42975d29549c7f338943a"
+    },
+    "G65": {
+      "best": {
+        "energy": -5562.0,
+        "optimal": true,
+        "reference": "M. Glass, M. Feder, Maximum cut algorithms and upper bounds for planar and toroidal graphs, arXiv:2606.28478, 2026."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G65"
+      },
+      "sha256": "3e27136dc279143627305ec7a27c53d800b5a8f3946c5348946a4955cd86d52f"
+    },
+    "G66": {
+      "best": {
+        "energy": -6364.0,
+        "optimal": false,
+        "reference": "V. P. Shylo, F. Glover, I. V. Sergienko, Teams of global equilibrium search algorithms for solving the weighted maximum cut problem in parallel, Cybernetics and Systems Analysis 51(1):16-24, 2015."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G66"
+      },
+      "sha256": "daac019caa5fbddba725d6737da97eb89f5b4380af209280b5f943390c0ed16c"
+    },
+    "G67": {
+      "best": {
+        "energy": -6950.0,
+        "optimal": false,
+        "reference": "V. P. Shylo, F. Glover, I. V. Sergienko, Teams of global equilibrium search algorithms for solving the weighted maximum cut problem in parallel, Cybernetics and Systems Analysis 51(1):16-24, 2015."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G67"
+      },
+      "sha256": "01481a0bb46387015589255bbc2fa444a854e8ecef77fcb49a4bb8fbea20ce06"
+    },
+    "G7": {
+      "best": {
+        "energy": -2006.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G7"
+      },
+      "sha256": "e5b582f2be82048f3910b6397bdd07523eef431706fbc9ebc195deef85f33121"
+    },
+    "G70": {
+      "best": {
+        "energy": -9595.0,
+        "optimal": false,
+        "reference": "O. Goudet, A. Goëffon, J.-K. Hao, A large population island framework for the unconstrained binary quadratic problem, Computers & Operations Research 168:106684, 2024."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G70"
+      },
+      "sha256": "ee497078afbc00422a9f1308bbad5fda9cc0b4a5a34ab03b09f965344c4f54be"
+    },
+    "G72": {
+      "best": {
+        "energy": -7008.0,
+        "optimal": true,
+        "reference": "M. Glass, M. Feder, Maximum cut algorithms and upper bounds for planar and toroidal graphs, arXiv:2606.28478, 2026."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G72"
+      },
+      "sha256": "1dc02dd6d2a30f123d01d8c25e0952bfbaf14b168e1377ac3ee9ef5407c27d65"
+    },
+    "G8": {
+      "best": {
+        "energy": -2005.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G8"
+      },
+      "sha256": "6f3545274e92682940d6bde2f12e595a34539be9e21f18ffb46d2ae4c2671159"
+    },
+    "G9": {
+      "best": {
+        "energy": -2054.0,
+        "optimal": false,
+        "reference": "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+      },
+      "origin": {
+        "reference": "C. Helmberg, F. Rendl, A spectral bundle method for semidefinite programming, SIAM Journal on Optimization 10(3):673-696, 2000. Generated with rudy (G. Rinaldi). Taken from: Y. Ye, Gset, https://web.stanford.edu/~yyye/yyye/Gset/",
+        "url": "https://web.stanford.edu/~yyye/yyye/Gset/G9"
+      },
+      "sha256": "b1e84ac131c2384b191757217c30dcca3258166b6a3749d0c13d6c882ebcf5c1"
+    }
   }
 }

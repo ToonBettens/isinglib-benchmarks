@@ -1,1 +1,10 @@
+# BiqMac
 isinglib-sa-2026-10-12 = "isinglib simulated_annealing (8 runs x 5000 sweeps), 2026-10-12"
+
+# Gset
+ma2017 = "F. Ma, J.-K. Hao, A multiple search operator heuristic for the max-k-cut problem, Annals of Operations Research 248(1):365-403, 2017 (values as in arXiv:1510.09156)."
+shylo2015 = "V. P. Shylo, F. Glover, I. V. Sergienko, Teams of global equilibrium search algorithms for solving the weighted maximum cut problem in parallel, Cybernetics and Systems Analysis 51(1):16-24, 2015."
+goudet2024 = "O. Goudet, A. Goëffon, J.-K. Hao, A large population island framework for the unconstrained binary quadratic problem, Computers & Operations Research 168:106684, 2024."
+zick2026 = "K. M. Zick et al., Cosm: Collective switched motion for sparse Ising optimization, arXiv:2605.30355, 2026."
+khan2025 = "N. Khan et al., New best-known max-cut solution for the G63 instance in the G-set benchmark, arXiv:2510.21105, 2025."
+glass2026 = "M. Glass, M. Feder, Maximum cut algorithms and upper bounds for planar and toroidal graphs, arXiv:2606.28478, 2026."
