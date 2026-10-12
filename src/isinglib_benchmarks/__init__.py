@@ -5,10 +5,12 @@ from importlib.metadata import version
 from pathlib import Path, PurePosixPath
 from typing import Any
 
+import numpy as np
+import numpy.typing as npt
 from isinglib import Problem
 from isinglib.io import npz
 
-__all__ = ("__version__", "info", "list_families", "list_instances", "load")
+__all__ = ("__version__", "best_spins", "info", "list_families", "list_instances", "load")
 
 __version__ = version("isinglib-benchmarks")
 
@@ -54,6 +56,25 @@ def info(family: str, instance: str, *, root: str | Path | None = None) -> dict[
         return None
     index = json.loads(index_path.read_text(encoding="utf-8"))
     return index.get(family, {}).get(_relative(instance, "instance").as_posix())
+
+
+def best_spins(family: str, instance: str, *, root: str | Path | None = None) -> npt.NDArray | None:
+    """Return the spins reaching an instance's best known energy, or None if none are known.
+
+    They are stored in `info(...)["best"]["spins"]` as `np.packbits(spins > 0)` in hex,
+    so `load(...).energy(best_spins(...)) == info(...)["best"]["energy"]` exactly.
+
+    Args:
+        family: Benchmark family, e.g. `"biqmac"`.
+        instance: Instance path within the family, e.g. `"rudy/pm1s_80.0"`.
+        root: Data tree to read from; defaults to the shipped data.
+    """
+    packed = ((info(family, instance, root=root) or {}).get("best") or {}).get("spins")
+    if packed is None:
+        return None
+    n = load(family, instance, root=root).n
+    bits = np.unpackbits(np.frombuffer(bytes.fromhex(packed), dtype=np.uint8), count=n)
+    return np.where(bits == 1, 1.0, -1.0)
 
 
 def _root(root: str | Path | None) -> Path:

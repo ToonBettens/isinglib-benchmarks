@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
+import numpy as np
 import pytest
 from isinglib import generators
 from isinglib.io import npz
@@ -43,3 +45,15 @@ def test_instance_cannot_leave_the_tree(tree: Path, instance: str) -> None:
 def test_family_must_be_one_name_inside_the_tree(tree: Path, family: str) -> None:
     with pytest.raises(ValueError, match="family"):
         bm.load(family, "C5", root=tree)
+
+
+def test_best_spins_unpack_to_the_stored_state(tree: Path) -> None:
+    """Five spins pack into one byte with three bits of padding, which must not leak back."""
+    spins = np.array([1.0, -1.0, -1.0, 1.0, 1.0])
+    packed = np.packbits(spins > 0).tobytes().hex()
+    index = {"flat": {"C5": {"best": {"energy": -1.0, "optimal": False, "reference": "test", "spins": packed}}}}
+    (tree / "index.json").write_text(json.dumps(index))
+    stored = bm.best_spins("flat", "C5", root=tree)
+    assert stored is not None
+    assert np.array_equal(stored, spins)
+    assert bm.best_spins("nested", "sub/pm1s_80.0", root=tree) is None

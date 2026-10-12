@@ -1,6 +1,6 @@
 r"""Translate the BiqMac library from `upstream/biqmac/` into the shipped data tree.
 
-Run from the repo root: `uv run python scripts/biqmac.py [--fetch]`.
+Run from the repo root: `uv run python translate/biqmac.py [--fetch]`.
 It rewrites `data/biqmac/` and the "biqmac" family of `index.json`.
 
 Upstream (https://biqmac.aau.at/biqmaclib.html) is kept unmodified: one tarball
@@ -12,26 +12,28 @@ instance's value. A value is optimal unless the report marks it as a bound
 from __future__ import annotations
 
 import argparse
-import hashlib
-import json
 import re
 import shutil
 import tarfile
-import urllib.request
 from pathlib import Path
 
-import numpy as np
-from isinglib import Problem
-from isinglib.io import npz
-from isinglib.mappings import maxcut, qubo
+from _common import (
+    DATA,
+    REPO,
+    best,
+    load_claims,
+    parse_biq_sparse,
+    parse_rudy,
+    upstream,
+    write_family,
+    write_instance,
+)
 
-REPO = Path(__file__).resolve().parent.parent
 UPSTREAM = REPO / "upstream" / "biqmac"
-DATA = REPO / "src" / "isinglib_benchmarks" / "data"
 FAMILY = "biqmac"
 
 LIBRARY = "https://biqmac.aau.at/"
-CITATION = (
+REFERENCE = (
     "A. Wiegele, Biq Mac Library - A collection of Max-Cut and quadratic 0-1 programming instances "
     "of medium size, Alpen-Adria-Universität Klagenfurt, 2007."
 )
@@ -84,24 +86,10 @@ SUBFAMILIES: dict[str, tuple[str, str, str, str, str]] = {
 VALUE = re.compile(r"(\$\\[lg]e\$)?\s*(-?\d+)")
 
 
-def upstream(name: str, sha256: str, url: str, *, fetch: bool) -> Path:
-    """Return the verified upstream file, downloading it first if allowed and missing."""
-    path = UPSTREAM / name
-    if not path.is_file():
-        if not fetch:
-            raise FileNotFoundError(f"{path} is missing; rerun with --fetch to download it from {url}.")
-        UPSTREAM.mkdir(parents=True, exist_ok=True)
-        urllib.request.urlretrieve(url, path)
-    digest = hashlib.sha256(path.read_bytes()).hexdigest()
-    if digest != sha256:
-        raise ValueError(f"{path}: sha256 {digest} does not match the recorded {sha256}.")
-    return path
-
-
 def report_values(tex: str) -> dict[str, tuple[int, bool]]:
     """Map each instance in the report's tables to (value, proven optimal).
 
-    A row is `name & ... & value \\`. The value is the cell marked as a bound
+    A row is `name & ... & value \\\\`. The value is the cell marked as a bound
     if there is one (a lower bound may follow it), else the last cell.
     """
     values = {}
@@ -117,43 +105,11 @@ def report_values(tex: str) -> dict[str, tuple[int, bool]]:
     return values
 
 
-def read_rudy(text: str) -> Problem:
-    """Parse a rudy-format weighted graph as the max-cut `Problem` with `E(s) = -cut(s)`."""
-    n, edges = _entries(text)
-    src, dst, weight = edges[:, 0].astype(int) - 1, edges[:, 1].astype(int) - 1, edges[:, 2]
-    keep = src != dst
-    w = np.zeros((n, n))
-    np.add.at(w, (src[keep], dst[keep]), weight[keep])
-    np.add.at(w, (dst[keep], src[keep]), weight[keep])
-    return maxcut.encode(w)
-
-
-def read_sparse_qubo(text: str) -> Problem:
-    """Parse a BiqMac `.sparse` QUBO as the `Problem` with `E(s) = yᵀQy` at `y = (s + 1) / 2`."""
-    n, entries = _entries(text)
-    i, k, v = entries[:, 0].astype(int) - 1, entries[:, 1].astype(int) - 1, entries[:, 2]
-    q = np.zeros((n, n))
-    np.add.at(q, (i, k), v)
-    off = i != k
-    np.add.at(q, (k[off], i[off]), v[off])
-    return qubo.encode(q)
-
-
-def _entries(text: str) -> tuple[int, np.ndarray]:
-    """Split a BiqMac file into `n` and its `(m, 3)` entry list, checking `m` against the header."""
-    header, *rows = (line for line in text.splitlines() if line.strip() and not line.startswith("#"))
-    n, m = (int(token) for token in header.split())
-    entries = np.loadtxt(rows, ndmin=2)
-    if entries.shape != (m, 3):
-        raise ValueError(f"header promises {m} entries, found {entries.shape[0]}.")
-    return n, entries
-
-
 # Problem class -> (reader, published value -> Ising energy). The encodings make
 # the energy the QUBO objective itself, and minus the cut.
 CLASSES = {
-    "maxcut": (read_rudy, lambda value: -float(value)),
-    "qubo": (read_sparse_qubo, lambda value: float(value)),
+    "maxcut": (parse_rudy, lambda value: -float(value)),
+    "qubo": (parse_biq_sparse, lambda value: float(value)),
 }
 
 
@@ -162,16 +118,18 @@ def main() -> None:
     parser.add_argument("--fetch", action="store_true", help="download missing upstream files")
     args = parser.parse_args()
 
-    report = upstream(*REPORT, LIBRARY + REPORT[0], fetch=args.fetch)
+    report = upstream(UPSTREAM / REPORT[0], REPORT[1], LIBRARY + REPORT[0], fetch=args.fetch)
     values = report_values(report.read_text(encoding="utf-8"))
+    claims = load_claims(FAMILY)
 
     shutil.rmtree(DATA / FAMILY, ignore_errors=True)
-    entries = {}
+    family_entries = {}
     for subfamily, (tarball, sha256, directory, problem_class, origin) in SUBFAMILIES.items():
-        archive = upstream(tarball, sha256, LIBRARY + "library/tar_files/" + tarball, fetch=args.fetch)
+        url = LIBRARY + "library/tar_files/" + tarball
+        archive = upstream(UPSTREAM / tarball, sha256, url, fetch=args.fetch)
+        read, to_energy = CLASSES[problem_class]
         with tarfile.open(archive) as tar:
             members = {Path(m.name).name.removesuffix(".sparse"): m for m in tar.getmembers() if m.isfile()}
-            read, energy = CLASSES[problem_class]
             for name in sorted(set(members) - set(values)):
                 print(f"skipped {subfamily}/{name}: no value in the report")
             for name in sorted(set(members) & set(values)):
@@ -179,25 +137,22 @@ def main() -> None:
                 assert extracted is not None
                 problem = read(extracted.read().decode())
                 instance = f"{subfamily}/{name}"
-                target = DATA / FAMILY / f"{instance}.npz"
-                target.parent.mkdir(parents=True, exist_ok=True)
-                npz.write(problem, target, overwrite=True)
                 value, optimal = values[name]
-                entries[instance] = {
-                    "problem": problem_class,
-                    "published_value": value,
-                    "best_known_energy": energy(value),
-                    "optimal": optimal,
-                    "citation": f"{CITATION} {origin}",
-                    "source_url": LIBRARY + directory + Path(members[name].name).name,
-                    "sha256": hashlib.sha256(target.read_bytes()).hexdigest(),
+                report = {"energy": to_energy(value), "optimal": optimal, "reference": REFERENCE}
+                family_entries[instance] = {
+                    "sha256": write_instance(problem, FAMILY, instance),
+                    "origin": {
+                        "reference": f"{origin} Taken from: {REFERENCE}",
+                        "url": LIBRARY + directory + Path(members[name].name).name,
+                    },
+                    "best": best(problem, [report, *claims.get(instance, [])]),
                 }
 
-    index_path = DATA / "index.json"
-    index = json.loads(index_path.read_text(encoding="utf-8"))
-    index[FAMILY] = entries
-    index_path.write_text(json.dumps(index, indent=2, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"{FAMILY}: wrote {len(entries)} instances")
+    if unknown := sorted(set(claims) - set(family_entries)):
+        raise ValueError(f"claims/{FAMILY}.toml has claims on instances that do not exist: {unknown}.")
+    write_family(FAMILY, family_entries)
+    certified = sum("spins" in (entry["best"] or {}) for entry in family_entries.values())
+    print(f"{FAMILY}: wrote {len(family_entries)} instances, {certified} with spins")
 
 
 if __name__ == "__main__":

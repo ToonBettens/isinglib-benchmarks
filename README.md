@@ -28,4 +28,6 @@ uv run ty check
 uv run pytest
 ```
 
-Translation scripts that turn upstream files into the npz tree live in `scripts/`.
+The data is generated: the scripts in `translate/` turn the raw files in `upstream/` and the
+best values in `claims/` into the npz tree and `index.json`, see [`translate/README.md`](translate/README.md).
+To add or improve a best value, see [`claims/README.md`](claims/README.md).

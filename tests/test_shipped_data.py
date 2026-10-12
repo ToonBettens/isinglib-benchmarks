@@ -1,4 +1,4 @@
-"""The shipped data tree: every file loads, and the index describes only files that exist."""
+"""The shipped data tree: every file loads, and its metadata is consistent with it."""
 
 from __future__ import annotations
 
@@ -15,21 +15,23 @@ INSTANCES = [(family, instance) for family in bm.list_families() for instance in
 
 
 @pytest.mark.parametrize(("family", "instance"), INSTANCES)
-def test_instance_loads_and_matches_its_checksum(family: str, instance: str) -> None:
+def test_instance_matches_its_metadata(family: str, instance: str) -> None:
     problem = bm.load(family, instance)
-    assert problem.n > 0
     meta = bm.info(family, instance)
-    if meta is not None and "sha256" in meta:
-        digest = hashlib.sha256((DATA / family / f"{instance}.npz").read_bytes()).hexdigest()
-        assert digest == meta["sha256"]
+    assert meta is not None
+    digest = hashlib.sha256((DATA / family / f"{instance}.npz").read_bytes()).hexdigest()
+    assert digest == meta["sha256"]
+    assert set(meta["origin"]) == {"reference", "url"}
+    if "best" in meta:
+        assert {"energy", "optimal", "reference"} <= set(meta["best"]) <= {"energy", "optimal", "reference", "spins"}
+        spins = bm.best_spins(family, instance)
+        if spins is not None:
+            assert problem.energy(spins) == meta["best"]["energy"]
 
 
-def test_index_entries_point_at_files() -> None:
+def test_index_and_data_tree_list_the_same_instances() -> None:
+    """Every index entry has its file, and every shipped file has an entry."""
     index = json.loads((DATA / "index.json").read_text(encoding="utf-8"))
-    missing = [
-        f"{family}/{name}"
-        for family, entries in index.items()
-        for name in entries
-        if not (DATA / family / f"{name}.npz").is_file()
-    ]
-    assert missing == []
+    indexed = {(family, name) for family, entries in index.items() for name in entries}
+    assert set(INSTANCES) - indexed == set(), "shipped files without an index entry"
+    assert indexed - set(INSTANCES) == set(), "index entries without a file"
