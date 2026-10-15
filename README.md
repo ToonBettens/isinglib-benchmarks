@@ -10,6 +10,8 @@ bm.list_families()  # ["biqmac", ...]
 bm.list_instances("biqmac")  # ["rudy/pm1s_80.0", ...]
 problem = bm.load("biqmac", "rudy/pm1s_80.0")  # an isinglib Problem
 bm.info("biqmac", "rudy/pm1s_80.0")  # citation, source, best-known value, checksum
+bm.best_energy("biqmac", "rudy/pm1s_80.0")  # -79.0, or None if no value is known
+bm.best_spins("biqmac", "rudy/pm1s_80.0")  # a state reaching it, or None
 ```
 
 Instances are addressed by family and a path within it, mirroring the data tree

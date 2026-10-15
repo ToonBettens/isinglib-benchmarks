@@ -10,7 +10,7 @@ import numpy.typing as npt
 from isinglib import Problem
 from isinglib.io import npz
 
-__all__ = ("__version__", "best_spins", "info", "list_families", "list_instances", "load")
+__all__ = ("__version__", "best_energy", "best_spins", "info", "list_families", "list_instances", "load")
 
 __version__ = version("isinglib-benchmarks")
 
@@ -56,6 +56,21 @@ def info(family: str, instance: str, *, root: str | Path | None = None) -> dict[
         return None
     index = json.loads(index_path.read_text(encoding="utf-8"))
     return index.get(family, {}).get(_relative(instance, "instance").as_posix())
+
+
+def best_energy(family: str, instance: str, *, root: str | Path | None = None) -> float | None:
+    """Return an instance's best known energy, or None if none is known.
+
+    It is stored in `info(...)["best"]["energy"]` as the native isinglib energy,
+    so it compares directly with `load(...).energy(spins)` for any `spins`.
+
+    Args:
+        family: Benchmark family, e.g. `"biqmac"`.
+        instance: Instance path within the family, e.g. `"rudy/pm1s_80.0"`.
+        root: Data tree to read from; defaults to the shipped data.
+    """
+    best = (info(family, instance, root=root) or {}).get("best")
+    return None if best is None else float(best["energy"])
 
 
 def best_spins(family: str, instance: str, *, root: str | Path | None = None) -> npt.NDArray | None:

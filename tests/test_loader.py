@@ -57,3 +57,10 @@ def test_best_spins_unpack_to_the_stored_state(tree: Path) -> None:
     assert stored is not None
     assert np.array_equal(stored, spins)
     assert bm.best_spins("nested", "sub/pm1s_80.0", root=tree) is None
+
+
+def test_best_energy_reads_the_index(tree: Path) -> None:
+    index = {"flat": {"C5": {"best": {"energy": -3.0, "optimal": True, "reference": "test"}}}}
+    (tree / "index.json").write_text(json.dumps(index))
+    assert bm.best_energy("flat", "C5", root=tree) == -3.0
+    assert bm.best_energy("nested", "sub/pm1s_80.0", root=tree) is None
