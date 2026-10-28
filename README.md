@@ -1,6 +1,6 @@
 # isinglib-benchmarks
 
-Literature benchmark instances for [isinglib](../lib), shipped with the package as
+Literature benchmark instances for [isinglib](https://github.com/ToonBettens/isinglib), shipped with the package as
 isinglib-native npz files. Nothing is downloaded at runtime.
 
 ```python
