@@ -1,0 +1,23 @@
+[["clusters_8"]]
+energy = -13.599999999999998
+reference = "isinglib-bnb-2026-11-19"
+spins = "f0"
+optimal = true
+
+[["mattis_8"]]
+energy = -28.0
+reference = "isinglib-bnb-2026-11-19"
+spins = "b2"
+optimal = true
+
+[["ring_8"]]
+energy = -8.0
+reference = "isinglib-bnb-2026-11-19"
+spins = "ff"
+optimal = true
+
+[["triangle"]]
+energy = -1.0
+reference = "isinglib-bnb-2026-11-19"
+spins = "a0"
+optimal = true

@@ -1,7 +1,7 @@
 [project]
 name = "isinglib-benchmarks"
 version = "0.1.0"
-description = "Literature benchmark instances for isinglib, shipped as isinglib-native npz"
+description = "Benchmark instances for isinglib, shipped as isinglib-native npz"
 authors = [
     { name = "ToonBettens", email = "toon.bettens@outlook.com" }
 ]

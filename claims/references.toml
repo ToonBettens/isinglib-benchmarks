@@ -8,3 +8,7 @@ goudet2024 = "O. Goudet, A. Goëffon, J.-K. Hao, A large population island frame
 zick2026 = "K. M. Zick et al., Cosm: Collective switched motion for sparse Ising optimization, arXiv:2605.30355, 2026."
 khan2025 = "N. Khan et al., New best-known max-cut solution for the G63 instance in the G-set benchmark, arXiv:2510.21105, 2025."
 glass2026 = "M. Glass, M. Feder, Maximum cut algorithms and upper bounds for planar and toroidal graphs, arXiv:2606.28478, 2026."
+
+# Generated families (spinglass, motifs)
+isinglib-bnb-2026-11-19 = "isinglib branch_and_bound, proven optimal, 2026-11-19"
+isinglib-sa-tabu-2026-11-19 = "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19"

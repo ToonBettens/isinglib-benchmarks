@@ -5242,5 +5242,1361 @@
       },
       "sha256": "b1e84ac131c2384b191757217c30dcca3258166b6a3749d0c13d6c882ebcf5c1"
     }
+  },
+  "motifs": {
+    "clusters_8": {
+      "best": {
+        "energy": -13.599999999999998,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "f0"
+      },
+      "origin": {
+        "generator": "clusters(2, 4, 1.0, -0.1)",
+        "reference": "Hand-made motif, isinglib-benchmarks."
+      },
+      "sha256": "7dd2949f3fab5e813567372917f7cb3c6d3924d97c770f176fde19515ce87e2a"
+    },
+    "mattis_8": {
+      "best": {
+        "energy": -28.0,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "b2"
+      },
+      "origin": {
+        "generator": "mattis(complete(8), [1, -1, 1, 1, -1, -1, 1, -1])",
+        "reference": "Hand-made motif, isinglib-benchmarks."
+      },
+      "sha256": "a1ae843b1c3ab9a31628ea52365d3fb49004a86b8d1ffcd6fdd9a9bb73ae2b4f"
+    },
+    "ring_8": {
+      "best": {
+        "energy": -8.0,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "ff"
+      },
+      "origin": {
+        "generator": "constant(cycle(8), 1.0)",
+        "reference": "Hand-made motif, isinglib-benchmarks."
+      },
+      "sha256": "d18bd7e7720a6d321e6a21c4c9c26da665d1deaae3fac163c13266def75f4f7c"
+    },
+    "triangle": {
+      "best": {
+        "energy": -1.0,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "a0"
+      },
+      "origin": {
+        "generator": "constant(complete(3), -1.0)",
+        "reference": "Hand-made motif, isinglib-benchmarks."
+      },
+      "sha256": "40c7cff4890a3b814530ac4eefdcdb452a42def56eaff5ef4b054a67b0c6451f"
+    }
+  },
+  "spinglass": {
+    "ea3/gauss_125.0": {
+      "best": {
+        "energy": -208.4393178503681,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "f604860bc07c163de410ee045b3093c8"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, gaussian_couplings=True, rng=0)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "47ccf5bb3488b0da1ef337a71af01791ae27f4e37c879116d8b4b4b3297a3e45"
+    },
+    "ea3/gauss_125.1": {
+      "best": {
+        "energy": -187.54157540897955,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "43ad1f303566fca4d26a5ddb47a3df38"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, gaussian_couplings=True, rng=1)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "2a1d5d75c7ab43dd1bdb57da4e9a58e36a947a2b32e103b2b5c803dfa2a38b09"
+    },
+    "ea3/gauss_125.2": {
+      "best": {
+        "energy": -210.1938715573652,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "6fc8fc395573787c617a6d3ed618c498"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, gaussian_couplings=True, rng=2)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "c1b0b4818bbcf8b6f890ead1d51906b70bb584d7160f1e236a05547a4adb8901"
+    },
+    "ea3/gauss_125.3": {
+      "best": {
+        "energy": -218.42568160357206,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "5ec88b7986c792c53a84020f884864f8"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, gaussian_couplings=True, rng=3)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "6143a866823f48b8c31339ca1cffc027ae71c1c2ac14bf28b4897e463fe58fca"
+    },
+    "ea3/gauss_125.4": {
+      "best": {
+        "energy": -202.75881450482447,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "b5d5ee43ef84371e3597a064db022da8"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, gaussian_couplings=True, rng=4)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "0380e9549c629ea2d4040ea0524d265495c8d53b8562d2a7c75ee0f5d9458093"
+    },
+    "ea3/gauss_125.5": {
+      "best": {
+        "energy": -204.34668690110513,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "592e8c3b067df9d068508a2a72e7c6e8"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, gaussian_couplings=True, rng=5)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "0b2115e731a6024b7a131e665e7ad55b631fd405d41d22302b422b127be72192"
+    },
+    "ea3/gauss_125.6": {
+      "best": {
+        "energy": -218.6438767892769,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "ea3b9eedd195886ed074d1d83b354e48"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, gaussian_couplings=True, rng=6)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "304fd67fe639abce56c5bfa59b71f2b71954afbcedb9afc58d6cbcddacddbe31"
+    },
+    "ea3/gauss_125.7": {
+      "best": {
+        "energy": -194.39092189522805,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "4259fbd8b96d27f8962b6bcd290df9a0"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, gaussian_couplings=True, rng=7)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "52fb631034b2a43bf7911455f1c924cacf31e162d31938185d0b066f6ea58e43"
+    },
+    "ea3/gauss_125.8": {
+      "best": {
+        "energy": -221.98919913262716,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "b2a3f29768bcc5e7285a84e478332fc0"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, gaussian_couplings=True, rng=8)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "157a72fcc9045a075896ba696bbdcd76f7866068172a65d3ca64dbf614605da6"
+    },
+    "ea3/gauss_125.9": {
+      "best": {
+        "energy": -205.75439789425602,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "b0b743f96b6f4bfeb0770f38777e9bb8"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, gaussian_couplings=True, rng=9)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "269679a94b14b43e7f7cbdd067abe25254183f6b3402e38cb1b11cf7a77305fc"
+    },
+    "ea3/pm1_125.0": {
+      "best": {
+        "energy": -215.0,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "361186edc5f81acf4b934b963e9bb010"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, rng=0)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "65de5d6a7e2516197d0c1b9812b2ffd74438b4ae190c3cbe7a4482e14987f726"
+    },
+    "ea3/pm1_125.1": {
+      "best": {
+        "energy": -211.0,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "a103de55f6791cc0fb2f6361effbcaf0"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, rng=1)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "d632d308a85598d10b7ae80d9c4b34691a826980315de95cf464c5632e1d5aa4"
+    },
+    "ea3/pm1_125.2": {
+      "best": {
+        "energy": -217.0,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "04d0d16fa02602e98560e108b262b518"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, rng=2)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "5b3d74c9e0cce53bf3296846c0664f7b459e131c21c1e90709753e66b6094f63"
+    },
+    "ea3/pm1_125.3": {
+      "best": {
+        "energy": -219.0,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "e3a56661af7c72b0e3d2a2273cc02b40"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, rng=3)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "7a75221639c005b3b10d744f32f4ef5aade8df892bb8ec9770bde9ae19916d00"
+    },
+    "ea3/pm1_125.4": {
+      "best": {
+        "energy": -221.0,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "b07ae86571a0a85f5991d17ed63bf098"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, rng=4)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "7b21c1ff73331cd911e6aacb4258257460d2d07a66d58ec5eadf40f2929c4c23"
+    },
+    "ea3/pm1_125.5": {
+      "best": {
+        "energy": -219.0,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "c23d2fd2992d3bf906f4a92303e8dcf8"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, rng=5)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "9e4f7f95aaf8fc9101f4bdcf65edd3366d20476bb3675cb114e6b979fb0e9f48"
+    },
+    "ea3/pm1_125.6": {
+      "best": {
+        "energy": -221.0,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "dd808baafdcd16837b73223444255788"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, rng=6)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "3ef6448c7e20aaffc0a61d237ddd213e13bf57d64b4d5c9ac3f2229d946a3f80"
+    },
+    "ea3/pm1_125.7": {
+      "best": {
+        "energy": -221.0,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "4cdd7935383fb4a2d050ae9bcf8399d8"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, rng=7)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "cd72135d3a07acd946565e1d72fe9beb6fa34f86548c511f0d14b56d0169ee36"
+    },
+    "ea3/pm1_125.8": {
+      "best": {
+        "energy": -211.0,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "00a7b8de1b852816f86494af0b12eeb8"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, rng=8)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "dcccce0051b7d3c8d1a1d4b5528c954f0aeff4c96d3b7b2054f013a201f0ee23"
+    },
+    "ea3/pm1_125.9": {
+      "best": {
+        "energy": -215.0,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "40e7aa7a629634b12a7c64e0c7313790"
+      },
+      "origin": {
+        "generator": "isinglib.generators.edwards_anderson(L=5, rng=9)",
+        "reference": "S. F. Edwards, P. W. Anderson, Theory of spin glasses, Journal of Physics F 5(5):965-974, 1975."
+      },
+      "sha256": "9b1158e5b8aed668371152ff7be6ec8fda6d532c80d2df08857d32dfeb1a4d8a"
+    },
+    "sk/sk_12.0": {
+      "best": {
+        "energy": -6.802582203104547,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "4020"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=12, rng=0)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "bb04b64c21df2b1e333490252f582bcfb2f3e599ef3cecc76c320f23760664df"
+    },
+    "sk/sk_12.1": {
+      "best": {
+        "energy": -6.0357073044173974,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "1bc0"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=12, rng=1)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "c6282e74bd97953fb25a8723686e0a32e2165c3918892e44de40f8d6c794a414"
+    },
+    "sk/sk_12.2": {
+      "best": {
+        "energy": -8.431665185500538,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "3980"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=12, rng=2)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "37f38c6905a5a9000a636084007354fa37a82540f3d6ba73458e7edad0b4c72e"
+    },
+    "sk/sk_12.3": {
+      "best": {
+        "energy": -9.161966437313529,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "c260"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=12, rng=3)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "3590d5945d7f138ff07a6f0d5c3d9f0d4688bf376fe733429de8654ea420c218"
+    },
+    "sk/sk_12.4": {
+      "best": {
+        "energy": -7.528653334964208,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "ea00"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=12, rng=4)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "6bb1ff5084666b617a43262f5a102309cdcf3f6de0af51f779a79f35d56ec002"
+    },
+    "sk/sk_12.5": {
+      "best": {
+        "energy": -6.959054253883462,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "3200"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=12, rng=5)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "7136dc6038d186f80433cf77b8f3d19be22b3d01d0c3a50c1f0b63cbcb3e6c6e"
+    },
+    "sk/sk_12.6": {
+      "best": {
+        "energy": -6.469189833356138,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "dfc0"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=12, rng=6)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "0857b61fcd8b87f07851edf0bee858ce686c1cf53d0a36a69a7562d2454bc707"
+    },
+    "sk/sk_12.7": {
+      "best": {
+        "energy": -5.9763934764028415,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "6240"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=12, rng=7)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "dabb074cb36fe043a48388a8d7fc678512820e7ac122cb294ffb934ad6d1fd3f"
+    },
+    "sk/sk_12.8": {
+      "best": {
+        "energy": -6.813483735729658,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "79d0"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=12, rng=8)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "ffa6f86aba7a475b5dc6f94af2fac3cff994b6dec8d830a9ddf34f9d30dcfe28"
+    },
+    "sk/sk_12.9": {
+      "best": {
+        "energy": -9.664767533809192,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "ef80"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=12, rng=9)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "39ce277c451d78351c881cea0afd44bf7a07a21df2898b786c959a2e61af11f7"
+    },
+    "sk/sk_128.0": {
+      "best": {
+        "energy": -91.50672808963952,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "03b527d04b67c6550aac347245b7fb09"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=128, rng=0)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "f680bd7e936e15c9e85f0ec5b082e0dafd6438c5a2dd7acd234f5649b7fe019e"
+    },
+    "sk/sk_128.1": {
+      "best": {
+        "energy": -92.68647981840068,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "2fa9ac1a42d85b4aec658b928eb995b4"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=128, rng=1)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "6914586e2f44980e4941a8873256c145517db39a97afd8fef751da4143545ab2"
+    },
+    "sk/sk_128.2": {
+      "best": {
+        "energy": -95.12211827060702,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "1c64a4541ecb5cf278a73a5a3ddb6853"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=128, rng=2)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "68708a3a63e151993e3e52e3fc49ceeffe7a3a397d49d4c40d96441e6966a625"
+    },
+    "sk/sk_128.3": {
+      "best": {
+        "energy": -96.69092278042382,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "f4645cbf553184b152501484b1cb2377"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=128, rng=3)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "14a2eb1c696ca3c02fa91fc6ef64478146edc65b8210c95ee83aacc7827c06ee"
+    },
+    "sk/sk_128.4": {
+      "best": {
+        "energy": -94.9816970549283,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "fd2ab4a21f775f97a32a40b5aecc5dbf"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=128, rng=4)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "a3da7eebaec39f6609ca4d93fd0601e77f9d08b544866ae242a79b5d8a84bfa4"
+    },
+    "sk/sk_128.5": {
+      "best": {
+        "energy": -94.29262243573334,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "5ff2ba23bc35a88802cfdf1d5b9fefc6"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=128, rng=5)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "22f86e915d4a2504000a3c28a472acd53ad59f52505b5c1741ce436521d94ac3"
+    },
+    "sk/sk_128.6": {
+      "best": {
+        "energy": -91.12269593791984,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "42a74813ea146dca7b7d6ddfa1ed0c92"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=128, rng=6)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "73c3d0afbe0c7c8ab8471b72397db3d81b377c49c474ce334437fa45b2c7ead8"
+    },
+    "sk/sk_128.7": {
+      "best": {
+        "energy": -94.3073104774063,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "6769dd7aacccf06f92dbb0aafe656747"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=128, rng=7)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "f0dad5c6662f359e6e53c247817d33d7c77b61a748bc7632a6467846bbecb498"
+    },
+    "sk/sk_128.8": {
+      "best": {
+        "energy": -95.34463003276394,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "19578aaf4a3deede8433ad2c0bb223c8"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=128, rng=8)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "587ef03da6b1abcbff4c868ebbc7c0f767894bea420f3e0dd1dd12f0db7d883f"
+    },
+    "sk/sk_128.9": {
+      "best": {
+        "energy": -95.63724446236765,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "1d98e0dfc2107fac10de50e04d952a2d"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=128, rng=9)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "eaa4a78c9e1d5102663461e0638ba156f4a8d5b9ef1dd80a13587d5d2478c2b3"
+    },
+    "sk/sk_16.0": {
+      "best": {
+        "energy": -9.959442832060141,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "dab0"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=16, rng=0)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "2c85732af9d277af1019f68dd25f0295c580706c3f77f3f98ad77b384b803c1a"
+    },
+    "sk/sk_16.1": {
+      "best": {
+        "energy": -8.021925456665942,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "6b4c"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=16, rng=1)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "f7f80ad0dc919c42d8412ff4668afe8514830dba9276a85222cee945c7ff86f6"
+    },
+    "sk/sk_16.2": {
+      "best": {
+        "energy": -8.755852307636445,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "598c"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=16, rng=2)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "44cf26de8a905e0a367471993b44d470542af190422f81331a8934973d79961d"
+    },
+    "sk/sk_16.3": {
+      "best": {
+        "energy": -12.164935615760381,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "2b4a"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=16, rng=3)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "d8e6c5dddcdecc7ff7ea815ad70326ade52f64ad0c080a4b02bd17e0bdb7c70b"
+    },
+    "sk/sk_16.4": {
+      "best": {
+        "energy": -10.52239264404439,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "9c9a"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=16, rng=4)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "2b9e333df1e502fa4d7f5b0d4bfdba530e10e2b91375a42b9263b79a0f8e60b8"
+    },
+    "sk/sk_16.5": {
+      "best": {
+        "energy": -9.828755877381528,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "8d77"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=16, rng=5)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "0601d7d5b1462006b3e36adfb086278bba50fd146aedacf399e2e4cba26853ee"
+    },
+    "sk/sk_16.6": {
+      "best": {
+        "energy": -9.927903928259653,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "195e"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=16, rng=6)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "10c4cc680a2cf4dc1ad1d10284a25d0609e9fda9e6d31f02831d30cd344ec64f"
+    },
+    "sk/sk_16.7": {
+      "best": {
+        "energy": -9.345370869836195,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "0f47"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=16, rng=7)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "1568445526ad3dd5a34386f6c1a77541f0ab3c5957ac2a047d1322afcfe692db"
+    },
+    "sk/sk_16.8": {
+      "best": {
+        "energy": -11.257928863695971,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "8c77"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=16, rng=8)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "7f5a17eb3a3782e84484a8ec2d4f92cc84b578528279c977ca476f2e67002ccd"
+    },
+    "sk/sk_16.9": {
+      "best": {
+        "energy": -9.659341318400891,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "b943"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=16, rng=9)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "6471d0049d352086e7dadd59e893af8a086e4d0c23cebe2301e9cba01c94fa02"
+    },
+    "sk/sk_256.0": {
+      "best": {
+        "energy": -192.26665631721346,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "1569a451930aa87ada41cb43922a1b5da8316f02a1018c7a24b3cd5c47c94937"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=256, rng=0)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "279a73ecfbc33335286a67d130b0c2ec4b4fb77fc97d904011441864d9f385d4"
+    },
+    "sk/sk_256.1": {
+      "best": {
+        "energy": -187.79642110377534,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "539605767cd35995a5b99c99f102c40b2a85eb2272fdad0b3dac61259f6cc641"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=256, rng=1)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "520722e1bddd69dec304c1240d5122d145e05ac6369561c7b8f3bafdcd08555c"
+    },
+    "sk/sk_256.2": {
+      "best": {
+        "energy": -192.45357030681384,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "aa15fd63f51fc2a4f37a7acf281159cc514aca8326966dcc28cbee0edef53761"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=256, rng=2)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "e948a28269b0e0e23b4afff447129592762b07ba1211a1ed87b5f4247e2df3ae"
+    },
+    "sk/sk_256.3": {
+      "best": {
+        "energy": -187.4556570242816,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "7c83118ef84eadc5c7afcb3e3e3150c637f501fbf9f79dbf3298c88755d9b5ac"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=256, rng=3)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "89b1f45551d41e5d5433fc2855aea15d90e74ba3612e8404c3ee2c13afc3d395"
+    },
+    "sk/sk_256.4": {
+      "best": {
+        "energy": -189.26307996616998,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "205949138dfd64e31e4778f2a09f00342fc739c9ac6322ff8fff28684491e160"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=256, rng=4)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "e9959bec596d05d4b780661209c1d07a91f9401e8c9eb3e3c0aea923bd63ce5c"
+    },
+    "sk/sk_256.5": {
+      "best": {
+        "energy": -192.34276153277497,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "5eddcb25d323f7fc05fa983850a95c046f5ed52ebf925ea660eaa42842bd7eb1"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=256, rng=5)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "e781fa5fb19824486b52502b219a8f74e8a89b7ffba968ff6bbc04ec902df156"
+    },
+    "sk/sk_256.6": {
+      "best": {
+        "energy": -190.26021936961928,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "210813a3a66fae5e65f6430b132a8e80cee4c573dd24e2130b5fca6a54a0462e"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=256, rng=6)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "6e74eb9127789601ebececc1e11e7faf2863406a7b2b4929d7bfc2634cfd23d1"
+    },
+    "sk/sk_256.7": {
+      "best": {
+        "energy": -187.65937935972556,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "f9a61d33977d3cf694d64fe4eadd95e21babd46dfb2c2ccfa13014f64d311832"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=256, rng=7)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "47176448e721982359587577552ab57a442e8f6d0e179a72bc34549c450bb56a"
+    },
+    "sk/sk_256.8": {
+      "best": {
+        "energy": -195.4147502032955,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "25e91d315bdbd6b69b99301c5ac5974d6b7b2d2b92c0ba96f94d4b9ff2594b01"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=256, rng=8)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "5ed678d22882c527bc1bf4844c80b3859cc23136456171491c27ae37f83d09b6"
+    },
+    "sk/sk_256.9": {
+      "best": {
+        "energy": -191.0337268702403,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "09b5ce65fe9c3a953264ed8465e1fd45953ce4db075ebda48f4317041718c18f"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=256, rng=9)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "513d123304b4e01ac68cc56d6783ea06db1fd889af3924fee249353222951726"
+    },
+    "sk/sk_32.0": {
+      "best": {
+        "energy": -23.48718570213552,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "ab828f8d"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=32, rng=0)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "4648e519a867ce6060ac7133aacec5b26c8436ea17a418ee0606f5cef53c3277"
+    },
+    "sk/sk_32.1": {
+      "best": {
+        "energy": -19.968137220266456,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "31ad7226"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=32, rng=1)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "0074ff182f9608c5371406d0f244c57a6e316d1fd4fbabcf4e6dc3734044b3d1"
+    },
+    "sk/sk_32.2": {
+      "best": {
+        "energy": -22.329454820220803,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "a3a70e92"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=32, rng=2)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "00f0bed4bd8d4aefb1faa51614e4e6c824f515fbc7b1ad6be87fb8cafe4a69ce"
+    },
+    "sk/sk_32.3": {
+      "best": {
+        "energy": -23.086010478515895,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "da3dfb94"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=32, rng=3)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "347d5e52cdbef232f32e867c559549a35774c9050ce01a138b9f6880806adad8"
+    },
+    "sk/sk_32.4": {
+      "best": {
+        "energy": -20.894869455793774,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "b7d5a354"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=32, rng=4)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "c9817c4def756e25fafbe6449b9f1d15f363af4b416e8f1ad77c9278bb3f7c5e"
+    },
+    "sk/sk_32.5": {
+      "best": {
+        "energy": -20.984315785861376,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "62cec59f"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=32, rng=5)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "0d7613e3a75be735a3434958a1096b769c246e62347d5c7f03ee0ddf6a777974"
+    },
+    "sk/sk_32.6": {
+      "best": {
+        "energy": -21.985879988009874,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "8bd2bbbb"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=32, rng=6)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "eec6ae91b3561fa71d1a3a984d4938fb707f5453855aa12ebf77223e813c11e1"
+    },
+    "sk/sk_32.7": {
+      "best": {
+        "energy": -23.747114931694107,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "e03de4e7"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=32, rng=7)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "335d969f80133d329783ef4de28b1abd5a63ae2c85647b9e5aeded89e29c7d1e"
+    },
+    "sk/sk_32.8": {
+      "best": {
+        "energy": -21.818224005770297,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "6ba9414e"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=32, rng=8)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "5874440c1e4250ba7604df21a291556f1b4eb68c76404ed38711e696d483ca1a"
+    },
+    "sk/sk_32.9": {
+      "best": {
+        "energy": -20.63307871459427,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "73942363"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=32, rng=9)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "90aea741746cb14a6a12e6e497932473a7385f5aee93663a08bf26f867651c01"
+    },
+    "sk/sk_6.0": {
+      "best": {
+        "energy": -2.1236023457955278,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "24"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=6, rng=0)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "ddcddd3cdcc076f6df0d61d8f80db0d7dcc3f5b1675ce7e86b51783e1032437e"
+    },
+    "sk/sk_6.1": {
+      "best": {
+        "energy": -2.1502906261107206,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "f4"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=6, rng=1)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "604718471597aff4e930f1c294d4f5c1c0c6c758c6d5127ab5510c81a0b0bc07"
+    },
+    "sk/sk_6.2": {
+      "best": {
+        "energy": -2.877193848197483,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "94"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=6, rng=2)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "56b0e3bdd81cc7fabd12aa58b0c51a4b5eb663f8cd5d0f35b506a0e47ab80bc1"
+    },
+    "sk/sk_6.3": {
+      "best": {
+        "energy": -4.588398318502093,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "38"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=6, rng=3)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "cbdfc0cbce2a06698c94423555c8e7d3cd803061f3e33abc2122abeeb816d48f"
+    },
+    "sk/sk_6.4": {
+      "best": {
+        "energy": -2.8673083046755528,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "24"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=6, rng=4)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "44752fbad7e73371517d6cd5ab9fa64674e3a5723b0288aa2c649c6f00738da3"
+    },
+    "sk/sk_6.5": {
+      "best": {
+        "energy": -2.3191397235911277,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "8c"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=6, rng=5)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "1d87fcd361e30945f71ba04c8f2bba8787db68f70e1ee502be7ad9521338da32"
+    },
+    "sk/sk_6.6": {
+      "best": {
+        "energy": -3.5290883846786136,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "e8"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=6, rng=6)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "482683ec22be56fa4ed3abd3397e690d09ac41b2547ab5b58981ab3ebdfbf0e7"
+    },
+    "sk/sk_6.7": {
+      "best": {
+        "energy": -2.2226833995951245,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "58"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=6, rng=7)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "ce84eba29a19d51cd3cd31a5fa2fa78b4dd6cefe3f9585a4081ead8b9704a56c"
+    },
+    "sk/sk_6.8": {
+      "best": {
+        "energy": -4.745035091156303,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "80"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=6, rng=8)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "d545389bdeab4d7df477e091b842a6f76378ca3bfc430406a7e27409952cab15"
+    },
+    "sk/sk_6.9": {
+      "best": {
+        "energy": -2.6240562479073777,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "5c"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=6, rng=9)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "6cc5554ffae692a54ad59c8e7b2140cafe32c3bdb41941f1a0dc47de899edb4d"
+    },
+    "sk/sk_64.0": {
+      "best": {
+        "energy": -44.59836948146328,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "93c8de13a6ad160e"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=64, rng=0)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "7bb2f2209736be061cf9bc0cb3945491160893382f75829019f060c125b6bfba"
+    },
+    "sk/sk_64.1": {
+      "best": {
+        "energy": -48.89125552825935,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "a7610ec37c7fe55f"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=64, rng=1)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "4321ea41d44e36ab5e5acfbd3783fcda0ad9f74b30e2e6cc9f240e011f1a7778"
+    },
+    "sk/sk_64.2": {
+      "best": {
+        "energy": -48.12217526473685,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "704eb879ba7b500b"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=64, rng=2)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "b2d4a647260add25ab4a9596b11c054867f9f1468c1fa41e45b00d8e01e4793f"
+    },
+    "sk/sk_64.3": {
+      "best": {
+        "energy": -46.25191005199966,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "1575b6c8c1891b2d"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=64, rng=3)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "f11c98b23769e64ced7f190ebd6048b7faf147f135e6f0c978c2e17d3120c922"
+    },
+    "sk/sk_64.4": {
+      "best": {
+        "energy": -46.90218206627442,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "f8c8d269f6f236bb"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=64, rng=4)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "03af5d10466345ea645f43565c7958d9d95c0f3fce4c0173d66b8a8906339ee6"
+    },
+    "sk/sk_64.5": {
+      "best": {
+        "energy": -46.3026196892737,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "38fef43cebf233a1"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=64, rng=5)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "4b87812bf1048f5a68c31fa9e406ba88b8d94c683192665e7fb2edc1d5757fb0"
+    },
+    "sk/sk_64.6": {
+      "best": {
+        "energy": -44.4477537267006,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "13f51f1b6cf92764"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=64, rng=6)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "4da9eddfe8d7258a1d9ad70003d38ecf81b6e288d3b537f5362b63be55a584b3"
+    },
+    "sk/sk_64.7": {
+      "best": {
+        "energy": -43.06801324023999,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "271cb3fe3b88004b"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=64, rng=7)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "2f57962c58167788f43e9c0eba9ec68b0c2fd489f54616cf5e1f0d8e1beed86c"
+    },
+    "sk/sk_64.8": {
+      "best": {
+        "energy": -44.462617955023774,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "4e5bdd4d0c322b82"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=64, rng=8)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "f10fe3d33fd62e0ee27773bd94e24ee9452231e8edd01b69dd53046e03a46359"
+    },
+    "sk/sk_64.9": {
+      "best": {
+        "energy": -47.30059466603059,
+        "optimal": false,
+        "reference": "isinglib best of simulated_annealing (16 runs x 10000 sweeps) and tabu_search (16 runs x 100 n steps), 2026-11-19",
+        "spins": "d12e60340b6630a4"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=64, rng=9)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "8a92b917138f6bd8a481f4dfc32a4328a2d925068a8b262368c945d9a0577963"
+    },
+    "sk/sk_8.0": {
+      "best": {
+        "energy": -4.409876791344975,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "9f"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=8, rng=0)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "015bb68a281f260d5c2bf8d49d4e9f7bd4da716cbc4e12f4230c7fcd9db4141a"
+    },
+    "sk/sk_8.1": {
+      "best": {
+        "energy": -2.945676181211572,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "ee"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=8, rng=1)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "cfc4dcb3acf09ff16257c74ae7096b0be374190e256df2eeb6838c5631e0ef19"
+    },
+    "sk/sk_8.2": {
+      "best": {
+        "energy": -3.8693686992263583,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "c5"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=8, rng=2)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "fbb4a46a6fcc08dda9ab60d5fcb2db34225c15aaee8b7daddb39163df2a6e5c0"
+    },
+    "sk/sk_8.3": {
+      "best": {
+        "energy": -4.995141769963011,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "c8"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=8, rng=3)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "2b220a55742177b8f7580811a60cfac9ff4780f9e83f3016f89996c930e1da56"
+    },
+    "sk/sk_8.4": {
+      "best": {
+        "energy": -5.038109227688021,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "6d"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=8, rng=4)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "aaf8b4db5bc78d5e2c6fa6ed3dfbb1f7776d783c24835e27e6a19dfc63f4245d"
+    },
+    "sk/sk_8.5": {
+      "best": {
+        "energy": -4.499437199877574,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "79"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=8, rng=5)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "d826a69f17555fb732c2b516bbdb7694500ae30e203a3da91a6940d2c89a18f4"
+    },
+    "sk/sk_8.6": {
+      "best": {
+        "energy": -4.547587570055848,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "a3"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=8, rng=6)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "8054e6ba28b9042b986f26c96797313b02e74c8e44ffe5dad6eecf7c0bf61edb"
+    },
+    "sk/sk_8.7": {
+      "best": {
+        "energy": -3.901169770546323,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "f4"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=8, rng=7)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "2696ffe6e8dc7b8438f113010f56e55bd633127727dd80a03b3a3a639789998b"
+    },
+    "sk/sk_8.8": {
+      "best": {
+        "energy": -5.69921345192836,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "88"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=8, rng=8)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "b473aeb294697546a2f973ffd1b6f519e762a65eccbf795e7cfa9b0f75fe7b28"
+    },
+    "sk/sk_8.9": {
+      "best": {
+        "energy": -5.749843797924358,
+        "optimal": true,
+        "reference": "isinglib branch_and_bound, proven optimal, 2026-11-19",
+        "spins": "4a"
+      },
+      "origin": {
+        "generator": "isinglib.generators.sherrington_kirkpatrick(n=8, rng=9)",
+        "reference": "D. Sherrington, S. Kirkpatrick, Solvable model of a spin-glass, Physical Review Letters 35(26):1792-1796, 1975."
+      },
+      "sha256": "f3e3bcb16bea9a2b249631b25fdcbd95aebd296b17646bd8ea8adaf6a8c993da"
+    }
   }
 }

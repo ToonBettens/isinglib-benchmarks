@@ -1,0 +1,549 @@
+[["ea3/gauss_125.0"]]
+energy = -208.4393178503681
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "f604860bc07c163de410ee045b3093c8"
+
+[["ea3/gauss_125.1"]]
+energy = -187.54157540897955
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "43ad1f303566fca4d26a5ddb47a3df38"
+
+[["ea3/gauss_125.2"]]
+energy = -210.1938715573652
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "6fc8fc395573787c617a6d3ed618c498"
+
+[["ea3/gauss_125.3"]]
+energy = -218.42568160357206
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "5ec88b7986c792c53a84020f884864f8"
+
+[["ea3/gauss_125.4"]]
+energy = -202.75881450482447
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "b5d5ee43ef84371e3597a064db022da8"
+
+[["ea3/gauss_125.5"]]
+energy = -204.34668690110513
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "592e8c3b067df9d068508a2a72e7c6e8"
+
+[["ea3/gauss_125.6"]]
+energy = -218.6438767892769
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "ea3b9eedd195886ed074d1d83b354e48"
+
+[["ea3/gauss_125.7"]]
+energy = -194.39092189522805
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "4259fbd8b96d27f8962b6bcd290df9a0"
+
+[["ea3/gauss_125.8"]]
+energy = -221.98919913262716
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "b2a3f29768bcc5e7285a84e478332fc0"
+
+[["ea3/gauss_125.9"]]
+energy = -205.75439789425602
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "b0b743f96b6f4bfeb0770f38777e9bb8"
+
+[["ea3/pm1_125.0"]]
+energy = -215.0
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "361186edc5f81acf4b934b963e9bb010"
+
+[["ea3/pm1_125.1"]]
+energy = -211.0
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "a103de55f6791cc0fb2f6361effbcaf0"
+
+[["ea3/pm1_125.2"]]
+energy = -217.0
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "04d0d16fa02602e98560e108b262b518"
+
+[["ea3/pm1_125.3"]]
+energy = -219.0
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "e3a56661af7c72b0e3d2a2273cc02b40"
+
+[["ea3/pm1_125.4"]]
+energy = -221.0
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "b07ae86571a0a85f5991d17ed63bf098"
+
+[["ea3/pm1_125.5"]]
+energy = -219.0
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "c23d2fd2992d3bf906f4a92303e8dcf8"
+
+[["ea3/pm1_125.6"]]
+energy = -221.0
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "dd808baafdcd16837b73223444255788"
+
+[["ea3/pm1_125.7"]]
+energy = -221.0
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "4cdd7935383fb4a2d050ae9bcf8399d8"
+
+[["ea3/pm1_125.8"]]
+energy = -211.0
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "00a7b8de1b852816f86494af0b12eeb8"
+
+[["ea3/pm1_125.9"]]
+energy = -215.0
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "40e7aa7a629634b12a7c64e0c7313790"
+
+[["sk/sk_12.0"]]
+energy = -6.802582203104547
+reference = "isinglib-bnb-2026-11-19"
+spins = "4020"
+optimal = true
+
+[["sk/sk_12.1"]]
+energy = -6.0357073044173974
+reference = "isinglib-bnb-2026-11-19"
+spins = "1bc0"
+optimal = true
+
+[["sk/sk_12.2"]]
+energy = -8.431665185500538
+reference = "isinglib-bnb-2026-11-19"
+spins = "3980"
+optimal = true
+
+[["sk/sk_12.3"]]
+energy = -9.161966437313529
+reference = "isinglib-bnb-2026-11-19"
+spins = "c260"
+optimal = true
+
+[["sk/sk_12.4"]]
+energy = -7.528653334964208
+reference = "isinglib-bnb-2026-11-19"
+spins = "ea00"
+optimal = true
+
+[["sk/sk_12.5"]]
+energy = -6.959054253883462
+reference = "isinglib-bnb-2026-11-19"
+spins = "3200"
+optimal = true
+
+[["sk/sk_12.6"]]
+energy = -6.469189833356138
+reference = "isinglib-bnb-2026-11-19"
+spins = "dfc0"
+optimal = true
+
+[["sk/sk_12.7"]]
+energy = -5.9763934764028415
+reference = "isinglib-bnb-2026-11-19"
+spins = "6240"
+optimal = true
+
+[["sk/sk_12.8"]]
+energy = -6.813483735729658
+reference = "isinglib-bnb-2026-11-19"
+spins = "79d0"
+optimal = true
+
+[["sk/sk_12.9"]]
+energy = -9.664767533809192
+reference = "isinglib-bnb-2026-11-19"
+spins = "ef80"
+optimal = true
+
+[["sk/sk_128.0"]]
+energy = -91.50672808963952
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "03b527d04b67c6550aac347245b7fb09"
+
+[["sk/sk_128.1"]]
+energy = -92.68647981840068
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "2fa9ac1a42d85b4aec658b928eb995b4"
+
+[["sk/sk_128.2"]]
+energy = -95.12211827060702
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "1c64a4541ecb5cf278a73a5a3ddb6853"
+
+[["sk/sk_128.3"]]
+energy = -96.69092278042382
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "f4645cbf553184b152501484b1cb2377"
+
+[["sk/sk_128.4"]]
+energy = -94.9816970549283
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "fd2ab4a21f775f97a32a40b5aecc5dbf"
+
+[["sk/sk_128.5"]]
+energy = -94.29262243573334
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "5ff2ba23bc35a88802cfdf1d5b9fefc6"
+
+[["sk/sk_128.6"]]
+energy = -91.12269593791984
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "42a74813ea146dca7b7d6ddfa1ed0c92"
+
+[["sk/sk_128.7"]]
+energy = -94.3073104774063
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "6769dd7aacccf06f92dbb0aafe656747"
+
+[["sk/sk_128.8"]]
+energy = -95.34463003276394
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "19578aaf4a3deede8433ad2c0bb223c8"
+
+[["sk/sk_128.9"]]
+energy = -95.63724446236765
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "1d98e0dfc2107fac10de50e04d952a2d"
+
+[["sk/sk_16.0"]]
+energy = -9.959442832060141
+reference = "isinglib-bnb-2026-11-19"
+spins = "dab0"
+optimal = true
+
+[["sk/sk_16.1"]]
+energy = -8.021925456665942
+reference = "isinglib-bnb-2026-11-19"
+spins = "6b4c"
+optimal = true
+
+[["sk/sk_16.2"]]
+energy = -8.755852307636445
+reference = "isinglib-bnb-2026-11-19"
+spins = "598c"
+optimal = true
+
+[["sk/sk_16.3"]]
+energy = -12.164935615760381
+reference = "isinglib-bnb-2026-11-19"
+spins = "2b4a"
+optimal = true
+
+[["sk/sk_16.4"]]
+energy = -10.52239264404439
+reference = "isinglib-bnb-2026-11-19"
+spins = "9c9a"
+optimal = true
+
+[["sk/sk_16.5"]]
+energy = -9.828755877381528
+reference = "isinglib-bnb-2026-11-19"
+spins = "8d77"
+optimal = true
+
+[["sk/sk_16.6"]]
+energy = -9.927903928259653
+reference = "isinglib-bnb-2026-11-19"
+spins = "195e"
+optimal = true
+
+[["sk/sk_16.7"]]
+energy = -9.345370869836195
+reference = "isinglib-bnb-2026-11-19"
+spins = "0f47"
+optimal = true
+
+[["sk/sk_16.8"]]
+energy = -11.257928863695971
+reference = "isinglib-bnb-2026-11-19"
+spins = "8c77"
+optimal = true
+
+[["sk/sk_16.9"]]
+energy = -9.659341318400891
+reference = "isinglib-bnb-2026-11-19"
+spins = "b943"
+optimal = true
+
+[["sk/sk_256.0"]]
+energy = -192.26665631721346
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "1569a451930aa87ada41cb43922a1b5da8316f02a1018c7a24b3cd5c47c94937"
+
+[["sk/sk_256.1"]]
+energy = -187.79642110377534
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "539605767cd35995a5b99c99f102c40b2a85eb2272fdad0b3dac61259f6cc641"
+
+[["sk/sk_256.2"]]
+energy = -192.45357030681384
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "aa15fd63f51fc2a4f37a7acf281159cc514aca8326966dcc28cbee0edef53761"
+
+[["sk/sk_256.3"]]
+energy = -187.4556570242816
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "7c83118ef84eadc5c7afcb3e3e3150c637f501fbf9f79dbf3298c88755d9b5ac"
+
+[["sk/sk_256.4"]]
+energy = -189.26307996616998
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "205949138dfd64e31e4778f2a09f00342fc739c9ac6322ff8fff28684491e160"
+
+[["sk/sk_256.5"]]
+energy = -192.34276153277497
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "5eddcb25d323f7fc05fa983850a95c046f5ed52ebf925ea660eaa42842bd7eb1"
+
+[["sk/sk_256.6"]]
+energy = -190.26021936961928
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "210813a3a66fae5e65f6430b132a8e80cee4c573dd24e2130b5fca6a54a0462e"
+
+[["sk/sk_256.7"]]
+energy = -187.65937935972556
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "f9a61d33977d3cf694d64fe4eadd95e21babd46dfb2c2ccfa13014f64d311832"
+
+[["sk/sk_256.8"]]
+energy = -195.4147502032955
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "25e91d315bdbd6b69b99301c5ac5974d6b7b2d2b92c0ba96f94d4b9ff2594b01"
+
+[["sk/sk_256.9"]]
+energy = -191.0337268702403
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "09b5ce65fe9c3a953264ed8465e1fd45953ce4db075ebda48f4317041718c18f"
+
+[["sk/sk_32.0"]]
+energy = -23.48718570213552
+reference = "isinglib-bnb-2026-11-19"
+spins = "ab828f8d"
+optimal = true
+
+[["sk/sk_32.1"]]
+energy = -19.968137220266456
+reference = "isinglib-bnb-2026-11-19"
+spins = "31ad7226"
+optimal = true
+
+[["sk/sk_32.2"]]
+energy = -22.329454820220803
+reference = "isinglib-bnb-2026-11-19"
+spins = "a3a70e92"
+optimal = true
+
+[["sk/sk_32.3"]]
+energy = -23.086010478515895
+reference = "isinglib-bnb-2026-11-19"
+spins = "da3dfb94"
+optimal = true
+
+[["sk/sk_32.4"]]
+energy = -20.894869455793774
+reference = "isinglib-bnb-2026-11-19"
+spins = "b7d5a354"
+optimal = true
+
+[["sk/sk_32.5"]]
+energy = -20.984315785861376
+reference = "isinglib-bnb-2026-11-19"
+spins = "62cec59f"
+optimal = true
+
+[["sk/sk_32.6"]]
+energy = -21.985879988009874
+reference = "isinglib-bnb-2026-11-19"
+spins = "8bd2bbbb"
+optimal = true
+
+[["sk/sk_32.7"]]
+energy = -23.747114931694107
+reference = "isinglib-bnb-2026-11-19"
+spins = "e03de4e7"
+optimal = true
+
+[["sk/sk_32.8"]]
+energy = -21.818224005770297
+reference = "isinglib-bnb-2026-11-19"
+spins = "6ba9414e"
+optimal = true
+
+[["sk/sk_32.9"]]
+energy = -20.63307871459427
+reference = "isinglib-bnb-2026-11-19"
+spins = "73942363"
+optimal = true
+
+[["sk/sk_6.0"]]
+energy = -2.1236023457955278
+reference = "isinglib-bnb-2026-11-19"
+spins = "24"
+optimal = true
+
+[["sk/sk_6.1"]]
+energy = -2.1502906261107206
+reference = "isinglib-bnb-2026-11-19"
+spins = "f4"
+optimal = true
+
+[["sk/sk_6.2"]]
+energy = -2.877193848197483
+reference = "isinglib-bnb-2026-11-19"
+spins = "94"
+optimal = true
+
+[["sk/sk_6.3"]]
+energy = -4.588398318502093
+reference = "isinglib-bnb-2026-11-19"
+spins = "38"
+optimal = true
+
+[["sk/sk_6.4"]]
+energy = -2.8673083046755528
+reference = "isinglib-bnb-2026-11-19"
+spins = "24"
+optimal = true
+
+[["sk/sk_6.5"]]
+energy = -2.3191397235911277
+reference = "isinglib-bnb-2026-11-19"
+spins = "8c"
+optimal = true
+
+[["sk/sk_6.6"]]
+energy = -3.5290883846786136
+reference = "isinglib-bnb-2026-11-19"
+spins = "e8"
+optimal = true
+
+[["sk/sk_6.7"]]
+energy = -2.2226833995951245
+reference = "isinglib-bnb-2026-11-19"
+spins = "58"
+optimal = true
+
+[["sk/sk_6.8"]]
+energy = -4.745035091156303
+reference = "isinglib-bnb-2026-11-19"
+spins = "80"
+optimal = true
+
+[["sk/sk_6.9"]]
+energy = -2.6240562479073777
+reference = "isinglib-bnb-2026-11-19"
+spins = "5c"
+optimal = true
+
+[["sk/sk_64.0"]]
+energy = -44.59836948146328
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "93c8de13a6ad160e"
+
+[["sk/sk_64.1"]]
+energy = -48.89125552825935
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "a7610ec37c7fe55f"
+
+[["sk/sk_64.2"]]
+energy = -48.12217526473685
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "704eb879ba7b500b"
+
+[["sk/sk_64.3"]]
+energy = -46.25191005199966
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "1575b6c8c1891b2d"
+
+[["sk/sk_64.4"]]
+energy = -46.90218206627442
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "f8c8d269f6f236bb"
+
+[["sk/sk_64.5"]]
+energy = -46.3026196892737
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "38fef43cebf233a1"
+
+[["sk/sk_64.6"]]
+energy = -44.4477537267006
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "13f51f1b6cf92764"
+
+[["sk/sk_64.7"]]
+energy = -43.06801324023999
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "271cb3fe3b88004b"
+
+[["sk/sk_64.8"]]
+energy = -44.462617955023774
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "4e5bdd4d0c322b82"
+
+[["sk/sk_64.9"]]
+energy = -47.30059466603059
+reference = "isinglib-sa-tabu-2026-11-19"
+spins = "d12e60340b6630a4"
+
+[["sk/sk_8.0"]]
+energy = -4.409876791344975
+reference = "isinglib-bnb-2026-11-19"
+spins = "9f"
+optimal = true
+
+[["sk/sk_8.1"]]
+energy = -2.945676181211572
+reference = "isinglib-bnb-2026-11-19"
+spins = "ee"
+optimal = true
+
+[["sk/sk_8.2"]]
+energy = -3.8693686992263583
+reference = "isinglib-bnb-2026-11-19"
+spins = "c5"
+optimal = true
+
+[["sk/sk_8.3"]]
+energy = -4.995141769963011
+reference = "isinglib-bnb-2026-11-19"
+spins = "c8"
+optimal = true
+
+[["sk/sk_8.4"]]
+energy = -5.038109227688021
+reference = "isinglib-bnb-2026-11-19"
+spins = "6d"
+optimal = true
+
+[["sk/sk_8.5"]]
+energy = -4.499437199877574
+reference = "isinglib-bnb-2026-11-19"
+spins = "79"
+optimal = true
+
+[["sk/sk_8.6"]]
+energy = -4.547587570055848
+reference = "isinglib-bnb-2026-11-19"
+spins = "a3"
+optimal = true
+
+[["sk/sk_8.7"]]
+energy = -3.901169770546323
+reference = "isinglib-bnb-2026-11-19"
+spins = "f4"
+optimal = true
+
+[["sk/sk_8.8"]]
+energy = -5.69921345192836
+reference = "isinglib-bnb-2026-11-19"
+spins = "88"
+optimal = true
+
+[["sk/sk_8.9"]]
+energy = -5.749843797924358
+reference = "isinglib-bnb-2026-11-19"
+spins = "4a"
+optimal = true

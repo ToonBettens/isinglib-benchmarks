@@ -15,6 +15,8 @@ gives byte-identical files. Never edit the output by hand, change an input and r
 ```bash
 uv run python translate/biqmac.py           # --fetch downloads missing upstream files
 uv run python translate/gset.py             # about a minute: the largest graphs have 10000 nodes
+uv run python translate/spinglass.py        # generated families: spinglass, motifs
+uv run python translate/solve.py spinglass  # reference energies for unclaimed instances, then rerun the above
 uv run pytest                               # checks the output against itself
 ```
 
@@ -33,6 +35,15 @@ or anything in isinglib that changes how instances are encoded or written.
   `parse_biq_sparse` (BiqMac's QUBO matrices). A new format gets its own `parse_*`.
 - `<family>.py`: one per family, owning its whole run from top to bottom: where its
   upstream comes from, how to read it, its references and published values.
+- `solve.py`: appends reference energies for a generated family's unclaimed instances to its
+  claims, proven by `branch_and_bound` up to n = 32, else the best of SA and tabu runs.
+
+## Generated families
+
+`spinglass` and `motifs` have no upstream: their script calls isinglib with fixed seeds and
+ships the result, so a later change to a generator or to numpy's random streams does not change
+them. `origin.generator` records the call in place of `origin.url`. Their best values come from
+claims only, added by `solve.py`.
 
 ## The index entry
 

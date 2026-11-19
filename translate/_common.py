@@ -150,6 +150,11 @@ def best(problem: Problem, claims: list[dict[str, Any]]) -> dict[str, Any] | Non
     return block
 
 
+def generated_origin(reference: str, call: str) -> dict[str, str]:
+    """The `origin` of a generated instance: who defined the model, and the call that made it."""
+    return {"reference": reference, "generator": call}
+
+
 def write_family(family: str, family_entries: dict[str, Any]) -> None:
     """Replace `family`'s entries in `index.json`, leaving the other families untouched."""
     path = DATA / "index.json"
