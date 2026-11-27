@@ -1,6 +1,6 @@
 # isinglib-benchmarks
 
-Benchmark instances for [isinglib](https://github.com/ToonBettens/isinglib): literature libraries (BiqMac, Gset) and
+Benchmark instances for [isinglib](https://github.com/ToonBettens/isinglib): literature libraries (BiqMac, Gset, K2000) and
 generated families (spinglass, motifs), shipped with the package as isinglib-native npz files. Nothing is downloaded at runtime.
 
 ```python

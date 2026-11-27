@@ -1,4 +1,18 @@
 {
+  "K2000": {
+    "K2000": {
+      "best": {
+        "energy": -33337.0,
+        "optimal": false,
+        "reference": "OpenIsing (KU Leuven MICAS), best-known values in ising/benchmarks/G/optimal_energy.txt and G/README.md, commit 8be362e, 2026; the value is widely reported for K2000 since the simulated bifurcation papers (Goto et al.)."
+      },
+      "origin": {
+        "reference": "T. Inagaki et al., A coherent Ising machine for 2000-node optimization problems, Science 354(6312):603-606, 2016. Taken from: OpenIsing (KU Leuven MICAS), https://github.com/KULeuven-MICAS/openising",
+        "url": "https://raw.githubusercontent.com/KULeuven-MICAS/openising/8be362e01208ad8d484dd009e80c07550385e664/ising/benchmarks/G/K2000.txt"
+      },
+      "sha256": "ecaa869beb3fa5b93a657a19ec17a6cffd424dca32a42a61790e0005d4b7c0d8"
+    }
+  },
   "biqmac": {
     "be/be100.1": {
       "best": {

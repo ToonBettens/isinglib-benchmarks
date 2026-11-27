@@ -14,3 +14,6 @@ venv/
 # Build
 dist/
 build/
+
+# K2000 upstream: 22 MB, downloaded by `translate/k2000.py --fetch` (pinned commit, sha256-checked)
+upstream/K2000/

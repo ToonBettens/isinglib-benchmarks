@@ -1,0 +1,6 @@
+# Best known K2000 cut, as energy = -cut. Collected 2026-11-26 from OpenIsing's list.
+# Not proven optimal.
+
+[["K2000"]]
+energy = -33337.0
+reference = "openising-2026"
